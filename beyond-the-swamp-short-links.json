@@ -1,0 +1,114 @@
+{
+  "created": [
+    {
+      "chapter": 2,
+      "name": "In His Image",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/01/In-His-Image-Duet-Vocal.mp3",
+      "shortUrl": "https://go.skylerthomas.com/ZazW6B"
+    },
+    {
+      "chapter": 3,
+      "name": "You Still Know My Name",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/07/You-Still-Know-My-Name-Remastered.mp3",
+      "shortUrl": "https://go.skylerthomas.com/wjfV2i"
+    },
+    {
+      "chapter": 4,
+      "name": "Why Didn't You Tell Me About Jesus",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/06/Why-Didnt-You-Tell-Me-Remastered.mp3",
+      "shortUrl": "https://go.skylerthomas.com/f1s0eM"
+    },
+    {
+      "chapter": 5,
+      "name": "The Fruit of His Spirit",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/01/Fruit-of-the-Spirit-Female-1.mp3",
+      "shortUrl": "https://go.skylerthomas.com/1zoXHD"
+    },
+    {
+      "chapter": 9,
+      "name": "What is Prayer?",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/01/What-is-Prayer-Male-Vocal.mp3",
+      "shortUrl": "https://go.skylerthomas.com/DsW60X"
+    },
+    {
+      "chapter": 11,
+      "name": "Holy Communion",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/07/Holy-Communion-Remastered.mp3",
+      "shortUrl": "https://go.skylerthomas.com/TmvEwb"
+    },
+    {
+      "chapter": 12,
+      "name": "Lord We Lift Our Hearts",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/01/Lord-We-Life-Our-Hearts-Acappella-Choir.mp3",
+      "shortUrl": "https://go.skylerthomas.com/RENVkp"
+    },
+    {
+      "chapter": 13,
+      "name": "When the Promise Hurts",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/07/When-the-Promise-Hurts-Edit-Remastered-x2-Edit-Edit.mp3",
+      "shortUrl": "https://go.skylerthomas.com/Q7HEmZ"
+    },
+    {
+      "chapter": 15,
+      "name": "Forgiveness Requires Remembrance",
+      "originalUrl": "https://www.skylerthomas.com/wp-content/uploads/2025/02/Forgiveness-Duet.mp3",
+      "shortUrl": "https://go.skylerthomas.com/XpS8to"
+    },
+    {
+      "chapter": 18,
+      "name": "The Rose",
+      "originalUrl": "http://www.skylerthomas.com/wp-content/uploads/2015/01/The-Rose-Studio-Version.mp3",
+      "shortUrl": "https://go.skylerthomas.com/EcOXbS"
+    }
+  ],
+  "skipped": [
+    {
+      "chapter": 1,
+      "name": "Named By God",
+      "url": null
+    },
+    {
+      "chapter": 6,
+      "name": "The Rhythm of Life",
+      "url": null
+    },
+    {
+      "chapter": 7,
+      "name": "I Will Serve",
+      "url": null
+    },
+    {
+      "chapter": 8,
+      "name": "No Good Deed",
+      "url": null
+    },
+    {
+      "chapter": 10,
+      "name": "One Note",
+      "url": null
+    },
+    {
+      "chapter": 14,
+      "name": "The Heart of Glass",
+      "url": null
+    },
+    {
+      "chapter": 16,
+      "name": "The Battle Is Won",
+      "url": null
+    },
+    {
+      "chapter": 17,
+      "name": "What's Heaven Like?",
+      "url": null
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 18,
+    "created": 10,
+    "skipped": 8,
+    "errors": 0,
+    "missingUrls": 8
+  }
+}
