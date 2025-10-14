@@ -5,8 +5,8 @@
 
 **Song:** In His Image
 
-**Song URL:** https://go.skylerthomas.com/ZazW6B
-**Listen at:** https://go.skylerthomas.com/ZazW6B
+**Song URL:** https://go.skylerthomas.com/0XcUMN
+**Listen at:** https://go.skylerthomas.com/0XcUMN
 
 ![Scan to listen: In His Image](../skylerthomas3/qr-codes/qr-bts02-in-his-image.png)
 
