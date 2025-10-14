@@ -5,7 +5,11 @@
 
 **Song:** No Good Deed
 
-**Song URL:** *[To be added: https://www.skylerthomas.com/...]*
+**Song URL:** https://go.skylerthomas.com/oG6qwS
+**Listen at:** https://go.skylerthomas.com/oG6qwS
+
+![Scan to listen: No Good Deed](../skylerthomas3/qr-codes/qr-bts08-no-good-deed.png)
+
 
 **Theme:** Resting in grace while working hard; effort without earning; from performance to overflow
 

@@ -37,7 +37,11 @@ It's about relationship. Nearness. Abiding.
 # CHAPTER 9: What is Prayer?
 
 **Song:** What is Prayer?
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/DsW60X
+**Listen at:** https://go.skylerthomas.com/DsW60X
+
+![Scan to listen: What is Prayer?](../skylerthomas3/qr-codes/qr-bts09-i-will-serve.png)
+
 **Theme:** Prayer as relationship, not formula; conversing with God
 
 ## Opening Scripture Options:
@@ -80,7 +84,11 @@ Prayer isn't about technique. It's about talking WITH God, not performing FOR Go
 # CHAPTER 10: One Note
 
 **Song:** One Note
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/rgYmdb
+**Listen at:** https://go.skylerthomas.com/rgYmdb
+
+![Scan to listen: What is Prayer?](../skylerthomas3/qr-codes/qr-bts10-what-is-prayer.png)
+
 **Theme:** Simplicity and single-minded devotion; focused attention
 
 ## Opening Scripture Options:
@@ -119,7 +127,11 @@ Mature faith doesn't ADD more complexity. It strips away everything that isn't e
 # CHAPTER 11: Holy Communion
 
 **Song:** Holy Communion
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/TmvEwb
+**Listen at:** https://go.skylerthomas.com/TmvEwb
+
+![Scan to listen: One Note](../skylerthomas3/qr-codes/qr-bts11-one-note.png)
+
 **Theme:** Table fellowship; sacrament and remembrance; encountering Christ
 
 ## Opening Scripture Options:
@@ -157,7 +169,11 @@ Communion isn't empty ritual. It's encounter. The table where we remember, recei
 # CHAPTER 12: Lord We Lift Our Hearts
 
 **Song:** Lord We Lift Our Hearts
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/RENVkp
+**Listen at:** https://go.skylerthomas.com/RENVkp
+
+![Scan to listen: Lord We Lift Our Hearts](../skylerthomas3/qr-codes/qr-bts12-what-will-you-say.png)
+
 **Theme:** Corporate worship; community praise; the gathered church
 
 ## Opening Scripture Options:
@@ -224,7 +240,11 @@ It's about persevering IN the promised land when life gets hard.
 # CHAPTER 13: When the Promise Hurts
 
 **Song:** When the Promise Hurts
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/Q7HEmZ
+**Listen at:** https://go.skylerthomas.com/Q7HEmZ
+
+![Scan to listen: When the Promise Hurts](../skylerthomas3/qr-codes/qr-bts13-slip-and-slide.png)
+
 **Theme:** Waiting well; trusting delayed promises; faithful endurance
 
 ## Opening Scripture Options:
@@ -264,7 +284,11 @@ Waiting isn't wasted time. It's formation time. God's delays aren't His denials�
 # CHAPTER 14: The Heart of Glass
 
 **Song:** The Heart of Glass
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/FXQXve
+**Listen at:** https://go.skylerthomas.com/FXQXve
+
+![Scan to listen: The Heart of Glass](../skylerthomas3/qr-codes/qr-bts14-heart-of-glass.png)
+
 **Theme:** Vulnerability in strength; fragility and wholeness; beauty in brokenness
 
 ## Opening Scripture Options:
@@ -302,7 +326,11 @@ You don't have to become hard to become strong. The heart of glass—fragile but
 # CHAPTER 15: Forgiveness Requires Remembrance
 
 **Song:** Forgiveness Requires Remembrance
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/XpS8to
+**Listen at:** https://go.skylerthomas.com/XpS8to
+
+![Scan to listen: Forgiveness Requires Remembrance](../skylerthomas3/qr-codes/qr-bts15-heart-of-glass.png)
+
 **Theme:** Memory, forgiveness, and healing forward; remembering rightly
 
 ## Opening Scripture Options:
@@ -365,7 +393,11 @@ It puts them in context: temporary suffering, eternal glory.
 # CHAPTER 16: The Battle Is Won (Bloom Here)
 
 **Song:** The Battle Is Won (Bloom Here)
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/LizlRn
+**Listen at:** https://go.skylerthomas.com/LizlRn
+
+![Scan to listen: The Battle Is Won](../skylerthomas3/qr-codes/qr-bts16-battle-is-won.png)
+
 **Theme:** Finished work; living from victory not toward it; bloom where planted
 
 ## Opening Scripture Options:
@@ -403,7 +435,11 @@ The battle has been won. Jesus disarmed the powers. Now bloom where you're plant
 # CHAPTER 17: What's Heaven Like?
 
 **Song:** What's Heaven Like?
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/uwCkHB
+**Listen at:** https://go.skylerthomas.com/uwCkHB
+
+![Scan to listen: What's Heaven Like?](../skylerthomas3/qr-codes/qr-bts17-whats-heaven-like.png)
+
 **Theme:** Eternal perspective and present hope; heaven as earth renewed
 
 ## Opening Scripture Options:
@@ -442,7 +478,11 @@ Heaven isn't escape from earth—it's earth as it was always meant to be. Knowin
 # CHAPTER 18: The Rose
 
 **Song:** The Rose
-**Song URL:** *[To be added]*
+**Song URL:** https://go.skylerthomas.com/EcOXbS
+**Listen at:** https://go.skylerthomas.com/EcOXbS
+
+![Scan to listen: The Rose](../skylerthomas3/qr-codes/qr-bts18-the-rose.png)
+
 **Theme:** Beauty, transformation, and coming glory; becoming who you'll be forever
 
 ## Opening Scripture Options:

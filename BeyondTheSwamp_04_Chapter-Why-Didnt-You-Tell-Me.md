@@ -5,6 +5,12 @@
 
 **Song:** Why Didn't You Tell Me About Jesus
 
+**Song URL:** https://go.skylerthomas.com/f1s0eM
+**Listen at:** https://go.skylerthomas.com/f1s0eM
+
+![Scan to listen: Why Didn't You Tell Me About Jesus](../skylerthomas3/qr-codes/qr-bts04-why-didnt-you-tell-me.png)
+
+
 **Theme:** Witness - Your story matters; your transformation is meant to be shared; identity leads to mission
 
 ---

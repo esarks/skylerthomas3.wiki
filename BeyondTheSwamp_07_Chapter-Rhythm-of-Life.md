@@ -5,6 +5,12 @@
 
 **Song:** The Rhythm of Life
 
+**Song URL:** https://go.skylerthomas.com/LQcPBi
+**Listen at:** https://go.skylerthomas.com/LQcPBi
+
+![Scan to listen: The Rhythm of Life](../skylerthomas3/qr-codes/qr-bts06-rhythm-of-life.png)
+
+
 **Theme:** Living in God's seasons; trusting His timing; from frantic pace to sustainable rhythm
 
 ---

@@ -5,6 +5,12 @@
 
 **Song:** The Fruit of His Spirit
 
+**Song URL:** https://go.skylerthomas.com/1zoXHD
+**Listen at:** https://go.skylerthomas.com/1zoXHD
+
+![Scan to listen: The Fruit of His Spirit](../skylerthomas3/qr-codes/qr-bts05-fruit-of-his-spirit.png)
+
+
 **Theme:** Character Formation - What mature faith looks like; how the Spirit produces fruit naturally
 
 ---

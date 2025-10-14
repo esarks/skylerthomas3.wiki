@@ -5,6 +5,12 @@
 
 **Song:** Named By God
 
+**Song URL:** https://go.skylerthomas.com/vTcEr9
+**Listen at:** https://go.skylerthomas.com/vTcEr9
+
+![Scan to listen: Named By God](../skylerthomas3/qr-codes/qr-bts01-named-by-god.png)
+
+
 **Theme:** Called & Chosen - Your identity begins with God's naming, not your earning
 
 ---

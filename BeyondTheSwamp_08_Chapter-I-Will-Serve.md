@@ -5,7 +5,11 @@
 
 **Song:** I Will Serve
 
-**Song URL:** *[To be added: https://www.skylerthomas.com/...]*
+**Song URL:** https://go.skylerthomas.com/13Xedv
+**Listen at:** https://go.skylerthomas.com/13Xedv
+
+![Scan to listen: I Will Serve](../skylerthomas3/qr-codes/qr-bts07-i-will-serve.png)
+
 
 **Theme:** From receiving to giving; from being served to serving; discipleship lived out
 

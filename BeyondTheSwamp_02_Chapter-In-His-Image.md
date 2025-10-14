@@ -5,6 +5,12 @@
 
 **Song:** In His Image
 
+**Song URL:** https://go.skylerthomas.com/ZazW6B
+**Listen at:** https://go.skylerthomas.com/ZazW6B
+
+![Scan to listen: In His Image](../skylerthomas3/qr-codes/qr-bts02-in-his-image.png)
+
+
 **Theme:** Image Bearer - You were created to reflect Divine glory; your worth is intrinsic, not earned
 
 ---

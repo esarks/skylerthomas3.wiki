@@ -5,6 +5,12 @@
 
 **Song:** You Still Know My Name
 
+**Song URL:** https://go.skylerthomas.com/wjfV2i
+**Listen at:** https://go.skylerthomas.com/wjfV2i
+
+![Scan to listen: You Still Know My Name](../skylerthomas3/qr-codes/qr-bts03-you-still-know-my-name.png)
+
+
 **Theme:** Never Forgotten - Even when you forgot yourself, God remembered; you cannot be lost when you're known by name
 
 ---
