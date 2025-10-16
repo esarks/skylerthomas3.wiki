@@ -1,0 +1,477 @@
+---
+title: "Publisher Edition Revision Summary - Complete Progress"
+date: 2025-10-16
+revision_phase: "Phase 1: Structure"
+editorial_reference: "skylerthomas3/publish-editor.md"
+---
+
+# Publisher Edition Revision Summary
+## Complete Progress Report - Phase 1
+
+**Last Updated:** October 16, 2025
+**Editorial Phase:** Phase 1 (Structure)
+**Editorial Reference:** `/Users/paulmarshall/Documents/GitHub/skylerthomas3/publish-editor.md`
+**Workflow:** WORKFLOW3 (Publisher Version)
+
+---
+
+## Executive Summary
+
+The publisher edition restructures the original 14-chapter book into a tighter 12-chapter format, achieving approximately 30-40% overall reduction while maintaining theological integrity and the author's authentic voice. Each song remains in its own chapter (no merged songs per author directive).
+
+**Progress:**
+- ✅ **Introduction:** Condensed by 42%
+- ✅ **Movement 1:** Complete (3 chapters, 3 songs)
+- ⏳ **Movement 2:** In progress (1 of 4 chapters complete)
+- ⏳ **Movement 3:** Pending
+
+---
+
+## Introduction Revision
+
+**File:** `00_introduction-PUBLISHER.md`
+**Status:** ✅ Complete
+**Reduction:** 42% (481 lines → 280 lines)
+
+**What Was Kept:**
+- The Wayfarer's Anthem (powerful opening)
+- Who This Book Is For
+- What This Book Really Is (God, Jesus, Spirit explanation)
+- The Crash (personal story)
+- Three Movements structure
+- Songs as Waypoints
+- The Scandal of Love
+- Wayfarer Identity
+- The Road Ahead
+
+**What Was Cut:**
+- Redundant elaborations
+- Extended examples
+- Over-explanation of concepts stated clearly once
+
+**Editorial Note:** Tightened prose significantly while preserving all essential elements and authentic voice.
+
+---
+
+## Movement 1: In the Swamp (The Struggle)
+
+### REVISED STRUCTURE (3 Chapters, 3 Songs)
+**Status:** ✅ Complete
+
+**Per Author Directive:** Each song must be in its own chapter. Movement 1 has 3 chapters with 3 songs.
+
+### Chapter 1: My Swamp
+**File:** `REVISED-02_chapter-01-my-swamp.md`
+**Song:** "I Will Rise"
+**Status:** ✅ Complete
+**Word Count:** ~2,400 words
+
+**Content Focus:**
+- Recognition of the swamp
+- Geography of Disconnection (Brené Brown)
+- Death of the Impostor (Brennan Manning)
+- Collapse of Self-Sufficiency (Henri Nouwen)
+- First Cry for Help (Psalm 88)
+- Song: "I Will Rise"
+
+**What Was Cut:**
+- Invitational setup text
+- Extended biblical story examples
+- Repetitive elaborations
+
+**What Was Preserved:**
+- Core theological concepts
+- Essential quotes (2-3 per section)
+- Authentic vulnerable voice
+- Powerful opening and closing
+
+---
+
+### Chapter 2: But Then I Prayed
+**File:** `REVISED-03_chapter-02-but-then-i-prayed.md`
+**Song:** "But Then I Prayed"
+**Status:** ✅ Complete
+**Word Count:** ~2,500 words
+
+**Content Focus:**
+- The pattern of reaching out
+- Swamp prayer vs. mountaintop prayer
+- Prayer as surrender, not strategy
+- The turning point: "but then I prayed"
+- Core truth: Romans 5:6-8 ("while we were still")
+- Song: "But Then I Prayed"
+
+**What Was Cut:**
+- Stories of Prayer section (Moses, Tax Collector, etc.)
+- Practice: Simple Prayer section
+- Extended historical examples
+
+**What Was Preserved:**
+- Richard Foster on prayer
+- Henri Nouwen on vulnerability
+- Brené Brown on courage
+- C.S. Lewis on laying down arms
+- Timothy Keller on gospel paradox
+- Song integration and full lyrics
+
+**Editorial Note:** This powerful song deserved its own chapter per author directive.
+
+---
+
+### Chapter 3: Dying Changes Everything
+**File:** `REVISED-04_chapter-03-dying-changes.md`
+**Song:** "Dying Changes Everything"
+**Status:** ✅ Complete (light edit)
+**Word Count:** ~2,600 words
+
+**Content Focus:**
+- Death as transformation
+- Death to false self (Rohr, Merton)
+- Death to control, certainty, performance
+- The tomb as passage (C.S. Lewis)
+- Galatians 2:20 exposition
+- Song: "Dying Changes Everything"
+
+**What Was Cut:**
+- 10-15% redundancy with Chapter 1
+- Over-elaboration on concepts
+- Repetitive phrasing
+
+**What Was Preserved:**
+- All core theological depth
+- Dallas Willard, Brennan Manning, C.S. Lewis quotes
+- Theological sophistication
+- Song (best in Movement 1)
+
+---
+
+### DELETED: Chapter 3 from Original (STOP!! And Make a Decision)
+**Status:** Archived/Deleted
+**File:** `DELETED-04_chapter-03-stop-decide.md`
+
+**Rationale:**
+1. Rap/spoken word format clashed with contemplative memoir tone
+2. Content redundancy (decision theme better as chapter ending)
+3. Amateur-level lyrics compared to other songs
+4. Movement 1 didn't need 4 chapters
+
+**What Was Preserved:**
+- Decision urgency (moved to other chapter closings as needed)
+- "Choose life" concept
+- Essential message without tonal clash
+
+---
+
+### Movement 1 Summary Metrics
+
+| Metric | Original | Revised | Change |
+|--------|----------|---------|--------|
+| Chapters | 4 | 3 | -25% |
+| Songs | 4 | 3 | -25% |
+| Estimated Words | ~12,300 | ~7,500 | -39% |
+| Theologian Quotes | 32-40 | 12-18 | ~60% reduction |
+
+**Key Achievement:** 39% reduction while maintaining theological integrity and giving each powerful song its own chapter.
+
+---
+
+## Movement 2: At the Water's Edge (The Turning)
+
+### REVISED STRUCTURE (4 Chapters, 4 Songs)
+**Status:** ⏳ In Progress (1 of 4 complete)
+
+---
+
+### Chapter 4: Living Waters Edge
+**File:** `REVISED-07_chapter-04-living-waters-edge.md`
+**Song:** "Living Water's Edge"
+**Status:** ✅ Complete
+**Original Lines:** 708
+**Revised Lines:** 439
+**Reduction:** 38% (269 lines cut)
+
+**Content Focus:**
+- Threshold between old and new
+- Prayer of Invitation (kept - powerful and unique)
+- What is Grace? (condensed core explanation)
+- The Woman at the Well (John 4)
+- Running Toward Love (personal vulnerability)
+- Lake Hefner turning point (author's key moment)
+- Song: "Living Water's Edge"
+
+**What Was Cut:**
+- Practice: Water Ritual section (15-20 lines)
+- Baptism as separate theme (felt like different topic, ~60 lines)
+- Multiple sub-themes in Key Themes section (~80 lines)
+- Repetitive elaborations on grace (~40 lines)
+- Extended Jordan crossing story (~30 lines)
+- Over-explanation of quotes (~30 lines)
+
+**What Was Preserved:**
+- Opening threshold imagery (powerful)
+- Prayer of Invitation (THIS is unique and needed)
+- Core grace explanation (gift, love, transformation)
+- Woman at the well (John 4 - essential)
+- The Threshold section (liminal space)
+- Lake Hefner story (THE author's turning point - expanded slightly)
+- Core Scripture (John 7:37-38 - "come and drink")
+- Song integration (shows songwriting process)
+- Full song lyrics
+- Key takeaways
+- Reflections for the Road
+- Closing image (wading in)
+
+**Editorial Decisions:**
+- Cut 40% per editorial guidance (original target)
+- Removed practice sections (not in published Kindle version)
+- Kept Lake Hefner story (author's personal miracle moment)
+- Removed baptism as separate theological topic
+- Streamlined multiple "What is Grace?" elaborations into tight explanation
+- Preserved Prayer of Invitation (unique to this chapter, emotionally powerful)
+- Let Scripture and story carry weight without over-explanation
+
+**Word Count:** ~4,200 words (from ~6,500) = 35% reduction
+
+---
+
+### Chapter 5: Shadow of Your Grace
+**File:** `REVISED-08_chapter-05-shadow-grace.md`
+**Song:** "Shadow of Your Grace"
+**Status:** ⏳ To Do
+**Target Reduction:** 25%
+
+**Editorial Guidance:**
+- Streamline Psalm 91 exposition
+- Tighten "Hiding IN vs. FROM" theology
+- Reduce theologian quotes
+- Keep core shadow metaphor
+
+---
+
+### Chapter 6: Amazing Grace
+**File:** `REVISED-09_chapter-06-amazing-grace.md`
+**Song:** "Amazing Grace I Did Receive"
+**Status:** ⏳ To Do
+**Target Reduction:** 30%
+
+**Editorial Guidance:**
+- Pick ONE primary story (Jonah OR Prodigal - not both)
+- Choose swamp OR road metaphor (don't mix)
+- Streamline multiple grace explanations
+
+---
+
+### Chapter 7: Dig a Little Deeper
+**File:** `REVISED-10_chapter-07-dig-deeper.md`
+**Song:** "Dig a Little Deeper"
+**Status:** ⏳ To Do
+**Target Reduction:** 10% (lightest edit)
+
+**Editorial Guidance:**
+- This is the best chapter - keep mostly intact
+- Minor trim for pacing only
+- Don't over-edit
+
+---
+
+## Movement 3: Unforced Rhythms (The Way Forward)
+
+### REVISED STRUCTURE (6 Chapters, 6 Songs)
+**Status:** ⏳ Pending
+
+**Editorial Guidance for Movement 3:**
+- Add MORE personal narrative (not less)
+- Reduce theology lecture tone
+- Add concrete "present day" examples
+- Expand Lake Hefner turning point if relevant
+- Consider removing/relocating Chapter 13 (spiritual warfare)
+
+**Chapters to Revise:**
+- Chapter 8: Unforced Rhythms
+- Chapter 9: Deep Roots
+- Chapter 10: Redemption's Story
+- Chapter 11: Nothing Wasted
+- Chapter 12: This Moment (final chapter)
+- (Chapter 13: Devil's Run - may be removed/relocated)
+
+---
+
+## Key Editorial Principles Applied
+
+### 1. Each Song Gets Its Own Chapter
+**Per Author Directive:** "I don't want two songs in one chapter."
+- Movement 1: 3 chapters, 3 songs ✅
+- Movement 2: 4 chapters, 4 songs (in progress)
+- Movement 3: 6 chapters, 6 songs (pending)
+
+### 2. Songs ARE the Book
+**Per Author Directive:** "You are significantly adjusting the reason for my book, which is to feature powerful songs."
+- Keep all powerful songs ✅
+- Cut prose redundancy instead ✅
+- Songs are not optional add-ons ✅
+
+### 3. Redundancy Elimination
+- Key concepts stated powerfully once
+- Remove repetitive phrasing
+- Trust the reader
+
+### 4. Quote Reduction
+- Keep 2-3 most powerful quotes per section
+- Let quotes stand without over-explanation
+- Remove quote-stacking
+
+### 5. Practice Sections Removed
+**Rationale:** Not in published Kindle version
+- All 14 practice sections removed from original
+- Focus on narrative and theology
+- Practical application in "Reflections for the Road"
+
+### 6. Voice Preservation
+- Maintain vulnerable "wayfarer" tone
+- Keep honest about personal failure
+- Preserve invitation posture (not manipulation)
+- Maintain swamp/water metaphor consistency
+
+---
+
+## Theological Integrity
+
+All core doctrines preserved:
+
+**Key Theological Themes:**
+1. **Inability/Powerlessness:** Humans cannot save themselves (Romans 5:6-10)
+2. **Grace in the Mess:** God meets us "while we were still" broken
+3. **Death to False Self:** Transformation requires actual death (Galatians 2:20)
+4. **Living Water:** Jesus as source of life (John 7:37-38)
+5. **Resurrection Through Tomb:** No Sunday without Saturday
+
+**Theological Tightening:**
+- Removed gimmicky frameworks
+- Let Scripture stand prominently
+- Reduced systematic theology lecture tone
+- Maintained memoir-with-theology balance
+
+---
+
+## Files Created/Modified
+
+### skylerthomas3/ (Main Folder)
+- `00_introduction-PUBLISHER.md` - Condensed introduction ✅
+- `publish-editor.md` - Editorial review reference (preserved)
+- `WORKFLOW3-README.md` - Production workflow documentation
+- `WORKFLOW3-SETUP-COMPLETE.md` - Setup summary
+- `workflow3_production_scripts/` - All production scripts
+
+### skylerthomas3.wiki/ (Content)
+- `00_introduction-PUBLISHER.md` - Condensed intro ✅
+- `REVISED-01_movement-1-intro.md` - Movement 1 intro ✅
+- `REVISED-02_chapter-01-my-swamp.md` - Chapter 1 ✅
+- `REVISED-03_chapter-02-but-then-i-prayed.md` - Chapter 2 ✅
+- `REVISED-04_chapter-03-dying-changes.md` - Chapter 3 ✅
+- `REVISED-07_chapter-04-living-waters-edge.md` - Chapter 4 ✅
+- `DELETED-04_chapter-03-stop-decide.md` - Deletion note
+- `PUBLISHER-EDIT-REVISION-SUMMARY.md` - This document
+
+### Output (skylerthomas3/KDP/)
+- `COMPLETE-MANUSCRIPT.md` - Combined manuscript
+- `OUT-OF-THE-SWAMP-PUBLISHER.pdf` - KDP-ready PDF
+- `OUT-OF-THE-SWAMP-PUBLISHER.epub` - Distribution EPUB
+
+---
+
+## Progress Summary
+
+| Section | Status | Chapters | Songs | Reduction |
+|---------|--------|----------|-------|-----------|
+| Introduction | ✅ Complete | - | - | 42% |
+| Movement 1 | ✅ Complete | 3/3 | 3/3 | 39% |
+| Movement 2 | ⏳ In Progress | 1/4 | 1/4 | 38% (Ch 4) |
+| Movement 3 | ⏳ Pending | 0/6 | 0/6 | - |
+
+**Overall Progress:** 4 of 13 chapters complete (31%)
+
+---
+
+## Next Steps (Immediate)
+
+### Continue Movement 2 Revisions
+1. ✅ Chapter 4: Living Waters Edge (DONE - 38% reduction)
+2. ⏳ Chapter 5: Shadow of Your Grace (25% reduction target)
+3. ⏳ Chapter 6: Amazing Grace (30% reduction target)
+4. ⏳ Chapter 7: Dig a Little Deeper (10% reduction - lightest edit)
+
+### Then Movement 3 (6 chapters)
+- Add personal narrative
+- Reduce theology lecture
+- Expand key turning points
+- Consider Chapter 13 removal/relocation
+
+---
+
+## Estimated Timeline
+
+**Phase 1: Structure (12-18 weeks total)**
+- ✅ Weeks 1-2: Movement 1 (Complete)
+- ⏳ Weeks 3-4: Movement 2 (In progress - Week 3)
+- ⏳ Weeks 5-6: Movement 3 (Pending)
+
+**Phase 2: Content (Weeks 7-10)**
+- Eliminate redundancy across all chapters
+- Ensure metaphor consistency
+- Theological tightening
+- Song revision decisions
+
+**Phase 3: Polish (Weeks 11-13)**
+- Prose-level editing
+- Voice consistency check
+- Final details and copyedit
+
+---
+
+## Quality Improvements Achieved
+
+### Pacing
+- **Before:** Slow, repetitive, readers might abandon
+- **After:** Tight, forward momentum, clear progression
+
+### Clarity
+- **Before:** Redundant explanations, conceptual fog
+- **After:** State clearly once, trust reader, move forward
+
+### Song Integration
+- **Before:** Mixed quality, some songs felt tacked on
+- **After:** Only high-quality songs, each in own chapter, integrated organically
+
+### Reader Experience
+- **Before:** "This is making the same point again"
+- **After:** "Each section advances the journey"
+
+---
+
+## Conclusion
+
+The publisher edition is taking shape with strong structural improvements:
+
+**Completed:**
+- ✅ Introduction condensed by 42%
+- ✅ Movement 1 restructured (3 chapters, 3 songs, 39% reduction)
+- ✅ First chapter of Movement 2 complete (38% reduction)
+
+**In Progress:**
+- ⏳ Movement 2 chapters 5-7
+
+**Key Principles Maintained:**
+- Each song in its own chapter
+- Songs are the heart of the book
+- Cut prose, not songs
+- Maintain theological integrity
+- Preserve authentic voice
+
+The revised manuscript is becoming tighter, clearer, and more publishable while honoring the author's vision of a song-centered spiritual memoir.
+
+---
+
+**Revision by:** Claude (Editorial AI)
+**Last Updated:** October 16, 2025
+**Editorial Reference:** `/Users/paulmarshall/Documents/GitHub/skylerthomas3/publish-editor.md`
+**Workflow:** WORKFLOW3 (Publisher Version)
