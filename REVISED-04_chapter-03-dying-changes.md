@@ -1,15 +1,16 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-15
-editorial_note: "Light edit - removed redundancy with Ch 1, cut 10-15% for pacing"
+last_updated: 2025-10-16
+editorial_note: "Light edit - removed redundancy, cut 10-15% for pacing. Now Chapter 3 of Movement 1."
+version: "Publisher version - Movement 1, Chapter 3 of 3"
 ---
 
-# Out of the Swamp: How I Found Truth (Chapter 2)
+# Out of the Swamp: How I Found Truth (Chapter 3)
 
-*Last updated: 2025-10-15*
+*Last updated: 2025-10-16*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
-### Chapter 2: Dying Changes Everything
+### Chapter 3: Dying Changes Everything
 
 > "I have been crucified with Christ and I no longer live,
 > but Christ lives in me."
