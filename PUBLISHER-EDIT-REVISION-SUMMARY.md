@@ -380,7 +380,7 @@ The publisher edition restructures the original 14-chapter book into a tighter 1
 ## Movement 3: Unforced Rhythms (The Way Forward)
 
 ### REVISED STRUCTURE (5 Chapters, 5 Songs)
-**Status:** ⏳ In Progress (1 of 5 complete + intro)
+**Status:** ⏳ In Progress (2 of 5 complete + intro)
 
 **Editorial Guidance for Movement 3:**
 - Add MORE personal narrative (not less)
@@ -442,6 +442,46 @@ The publisher edition restructures the original 14-chapter book into a tighter 1
 - "ADD MORE personal narrative" means preserving existing narrative
 - This chapter rich with concrete personal examples
 - Removed only practice section and minor theological elaborations
+
+---
+
+### Chapter 9: Deep Roots, Strong Growth
+**File:** `REVISED-13_chapter-09-deep-roots.md`
+**Song:** "I Will Trust You Lord"
+**Status:** ✅ Complete
+**Original Lines:** 562
+**Revised Lines:** 488
+**Reduction:** 13% (74 lines cut)
+
+**Content Focus:**
+- The Work of Putting to Death (pride, reactivity, isolation, bitterness)
+- The Work of Cultivating What Belongs (humility, responsiveness, connection, forgiveness)
+- The Tree by Streams of Water (Psalm 1)
+- Roots Take Time
+- Stories: Parable of the Sower, Vine and Branches, Jeremiah's Promise
+- Song: "I Will Trust You Lord"
+
+**What Was Cut:**
+- Practice: Cultivating Deep Roots section
+- Minor theological elaborations
+- Repetitive explanatory paragraphs
+
+**What Was PRESERVED (per Movement 3 guidance):**
+- ALL personal narrative throughout
+- "I've spent years defending myself"
+- "I'm an introvert. When I'm hurting, my instinct is to withdraw"
+- "I've carried bitterness"
+- "I need people"
+- "I'm fifteen years into this journey"
+- "The counselor looked at me and said, 'Your roots haven't gone deep enough yet'"
+- Complete song integration with counselor's feedback
+- All "I" statements showing author's journey
+
+**Editorial Note:**
+- 13% reduction fits Movement 3 guidance (10-15%)
+- Preserved rich personal narrative about defending self, withdrawing, carrying bitterness
+- Counselor story kept intact (concrete present-day example)
+- Removed only practice section and minor theological redundancies
 
 ---
 
@@ -535,9 +575,9 @@ All core doctrines preserved:
 | Introduction | ✅ Complete | - | - | 42% |
 | Movement 1 | ✅ Complete | 3/3 | 3/3 | 39% avg |
 | Movement 2 | ✅ Complete | 4/4 | 4/4 | 25% avg (10% intro, 38% Ch4, 25% Ch5, 22% Ch6, 14% Ch7) |
-| Movement 3 | ⏳ In Progress | 1/5 | 1/5 | 12% avg (11% intro, 12% Ch8) |
+| Movement 3 | ⏳ In Progress | 2/5 | 2/5 | 12% avg (11% intro, 12% Ch8, 13% Ch9) |
 
-**Overall Progress:** 8 of 13 chapters complete (62%) + 3 movement intros
+**Overall Progress:** 9 of 13 chapters complete (69%) + 3 movement intros
 
 **Note:** Movement 3 has lower reduction percentages intentionally - editorial guidance is to ADD personal narrative, not reduce it.
 
