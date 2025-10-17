@@ -1,12 +1,11 @@
 ---
 wp_post_id: 2146
-last_updated: 2025-10-15
-revision_note: Revised to reflect 2-chapter structure (Chapters 1-2 merged, Chapter 3 deleted)
+last_updated: 2025-10-17 18:36:01
 ---
 
 # Out of the Swamp: How I Found Truth (Movement 1)
 
-*Last updated: 2025-10-15*
+*Last updated: 2025-10-17 18:36:01*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 
@@ -86,15 +85,19 @@ But it will be honest. And honest is the language healing speaks.
 
 **Chapter 1: My Swamp** - You recognize where you are. Stuck. Sinking. No longer able to pretend you're okay. This is the moment of brutal honesty: naming the swamp for what it is, crying out for help without pretense, and choosing to step toward the water's edge even when you're terrified.
 
-[I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
+Listen to the song: [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 
-**Chapter 2: Dying Changes Everything** - Something has to die. The false self. The illusions. The control. Death feels like the end, but it's actually the beginning. Before resurrection, there must be a tomb. This is the theological hinge of transformation—the radical truth that almost dying changes nothing, but actual dying changes everything.
+**Chapter 2: But Then I Prayed** - In your desperation, you cry out. Not eloquent words—raw, honest, desperate words. And you discover that honest conversation, even angry or doubting conversation, is the language of authentic relationship with God. Prayer isn't performance; it's presence.
 
-[Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
+Listen to the song: [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
+
+**Chapter 3: Dying Changes Everything** - Something has to die. The false self. The illusions. The control. Death feels like the end, but it's actually the beginning. Before resurrection, there must be a tomb. This is the theological hinge of transformation—the radical truth that almost dying changes nothing, but actual dying changes everything.
+
+Listen to the song: [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
 ---
 
-These two chapters don't offer quick fixes. They offer solidarity. They say: you're not alone in the swamp. You're not the first to sink. And somehow—mysteriously, miraculously—the swamp is where the journey toward healing begins.
+These three chapters don't offer quick fixes. They offer solidarity. They say: you're not alone in the swamp. You're not the first to sink. And somehow—mysteriously, miraculously—the swamp is where the journey toward healing begins.
 
 ---
 

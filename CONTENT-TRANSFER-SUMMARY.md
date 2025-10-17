@@ -3,7 +3,8 @@
 
 **Date:** October 16, 2025
 **Transfer Type:** Pre and Post Book Content
-**Status:** ✓ COMPLETE
+**Status:** ✓ COMPLETE - All files renamed with REVISED- prefix
+**Last Updated:** October 16, 2025 - 12:00 PM
 
 ---
 
@@ -15,30 +16,32 @@ All pre-book and post-book content has been successfully transferred from skyler
 
 ## Pre-Book Content Transferred (6 files)
 
+**All files renamed with REVISED- prefix**
+
 ### 1. Title and Copyright
-- **00_title-page.md** ✓
+- **REVISED-00_title-page.md** ✓
   - Book title page
   - Author name
 
-- **00_copyright-page.md** ✓
+- **REVISED-00_copyright-page.md** ✓
   - Copyright information
   - ISBN details
   - Publishing information
 
 ### 2. Dedication and Structure
-- **00_dedication.md** ✓
+- **REVISED-00_dedication.md** ✓
   - Book dedication
 
-- **00_table-of-contents.md** ✓
+- **REVISED-00_table-of-contents.md** ✓
   - Complete table of contents
   - Chapter listing
 
-- **00_book-structure.md** ✓
+- **REVISED-00_book-structure.md** ✓
   - Book structure overview
   - Movement descriptions
 
 ### 3. Introduction
-- **00_introduction-secular.md** ✓
+- **REVISED-00_introduction-secular.md** ✓
   - Main introduction to the book
   - Sets up the journey
   - Establishes voice and purpose
@@ -49,20 +52,22 @@ All pre-book and post-book content has been successfully transferred from skyler
 
 ## Movement Introductions Transferred (3 files)
 
+**All files renamed with REVISED- prefix**
+
 ### Movement 1
-- **01_movement-1-swamp-intro-secular.md** ✓
+- **REVISED-01_movement-1-swamp-intro-secular.md** ✓
   - "In the Swamp (The Struggle)"
   - Sets up Movement 1 themes
   - Introduces crisis and cry for help
 
 ### Movement 2
-- **06_movement-2-waters-edge-intro-secular.md** ✓
+- **REVISED-06_movement-2-waters-edge-intro-secular.md** ✓
   - "At the Water's Edge (Encountering Grace)"
   - Sets up Movement 2 themes
   - Introduces grace and transformation
 
 ### Movement 3
-- **11_movement-3-unforced-rhythms-intro-secular.md** ✓
+- **REVISED-11_movement-3-unforced-rhythms-intro-secular.md** ✓
   - "Unforced Rhythms (Living in Grace)"
   - Sets up Movement 3 themes
   - Introduces sustainable spiritual practices
@@ -78,26 +83,28 @@ Both original and revised versions are now available for comparison.
 
 ## Post-Book Content Transferred (4 files)
 
+**All files renamed with REVISED- prefix**
+
 ### 1. Epilogue
-- **99_epilogue.md** ✓
+- **REVISED-99_epilogue.md** ✓
   - Closing thoughts
   - Where the author is now
   - Final encouragement to readers
 
 ### 2. Acknowledgments
-- **99_acknowledgments.md** ✓
+- **REVISED-99_acknowledgments.md** ✓
   - Thank you to supporters
   - Recognition of influences
   - Gratitude section
 
 ### 3. About the Author
-- **99_about-author.md** ✓
+- **REVISED-99_about-author.md** ✓
   - Author biography
   - Background information
   - Contact/connection information
 
 ### 4. Song Access Instructions
-- **99_how-to-access-songs.md** ✓
+- **REVISED-99_how-to-access-songs.md** ✓
   - Instructions for QR codes
   - How to access songs online
   - Technical guidance for readers
@@ -106,25 +113,25 @@ Both original and revised versions are now available for comparison.
 
 ## File Organization in skylerthomas3.wiki
 
-### Pre-Book Section (00_*)
+### Pre-Book Section (REVISED-00_*)
 ```
-00_title-page.md
-00_copyright-page.md
-00_dedication.md
-00_table-of-contents.md
-00_book-structure.md
-00_introduction-secular.md (original)
-00_introduction-PUBLISHER.md (revised)
+REVISED-00_title-page.md
+REVISED-00_copyright-page.md
+REVISED-00_dedication.md
+REVISED-00_table-of-contents.md
+REVISED-00_book-structure.md
+REVISED-00_introduction-secular.md (from skylerthomas2wiki)
+00_introduction-PUBLISHER.md (already in skylerthomas3.wiki)
 ```
 
-### Movement Introductions (01_, 06_, 11_)
+### Movement Introductions (REVISED-##_)
 ```
-Original versions:
-01_movement-1-swamp-intro-secular.md
-06_movement-2-waters-edge-intro-secular.md
-11_movement-3-unforced-rhythms-intro-secular.md
+Transferred from skylerthomas2wiki:
+REVISED-01_movement-1-swamp-intro-secular.md
+REVISED-06_movement-2-waters-edge-intro-secular.md
+REVISED-11_movement-3-unforced-rhythms-intro-secular.md
 
-Revised versions:
+Already existed in skylerthomas3.wiki:
 REVISED-01_movement-1-intro.md
 REVISED-06_movement-2-intro.md
 REVISED-11_movement-3-intro.md
@@ -149,12 +156,12 @@ REVISED-12_chapter-08-unforced-rhythms.md
 [Additional chapters to be revised...]
 ```
 
-### Post-Book Section (99_*)
+### Post-Book Section (REVISED-99_*)
 ```
-99_epilogue.md
-99_acknowledgments.md
-99_about-author.md
-99_how-to-access-songs.md
+REVISED-99_epilogue.md
+REVISED-99_acknowledgments.md
+REVISED-99_about-author.md
+REVISED-99_how-to-access-songs.md
 ```
 
 ---
@@ -166,6 +173,21 @@ Files were copied using `cp` command from:
 - **Destination:** `/Users/paulmarshall/Documents/GitHub/skylerthomas3.wiki/`
 
 All original files remain intact in skylerthomas2wiki.
+
+## File Renaming (October 16, 2025 - 12:00 PM)
+
+**All transferred files renamed with REVISED- prefix**
+
+After the initial transfer, all 13 files were renamed to begin with "REVISED-" to:
+1. Clearly identify them as transferred content
+2. Maintain consistency with existing REVISED- naming convention
+3. Enable easy comparison with other versions
+4. Support the publisher's review workflow
+
+**Renamed files:**
+- All 6 pre-book content files: `00_*` → `REVISED-00_*`
+- All 3 movement intro files: `##_movement-*` → `REVISED-##_movement-*`
+- All 4 post-book content files: `99_*` → `REVISED-99_*`
 
 ---
 

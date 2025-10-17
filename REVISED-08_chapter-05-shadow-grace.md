@@ -1,16 +1,22 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-16
-editorial_note: "25% reduction - streamlined stories, condensed Psalm 91, removed practice"
-version: "Publisher version - Movement 2, Chapter 5 (was Ch 6)"
+last_updated: 2025-10-17 18:36:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 5)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: In the Shadow of Your Grace
+
+Listen to the song: [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
+
+**Listen at:** http://go.skylerthomas.com/wqg9eX
+
+![Scan to listen: In the Shadow of Your Grace](qr-ch06-shadow-grace.png)
+
+---
 
 > "Whoever dwells in the shelter of the Most High
 > will rest in the shadow of the Almighty."
@@ -18,15 +24,7 @@ version: "Publisher version - Movement 2, Chapter 5 (was Ch 6)"
 
 ---
 
-<img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />
-
-[In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
-
-![Scan to listen: In the Shadow of Your Grace](qr-ch06-shadow-grace.png)
-
----
-
-You've walked through several chapters now. You've named the swamp, cried out for help, let something die, and stepped into living water.
+<img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />You've walked through several chapters now. You've named the swamp, cried out for help, let something die, and stepped into living water.
 
 But now I need to ask you something important:
 

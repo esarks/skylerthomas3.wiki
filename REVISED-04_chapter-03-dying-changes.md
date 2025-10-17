@@ -1,28 +1,26 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-16
-editorial_note: "Light edit - removed redundancy, cut 10-15% for pacing. Now Chapter 3 of Movement 1."
-version: "Publisher version - Movement 1, Chapter 3 of 3"
+last_updated: 2025-10-17 18:36:03
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 3)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:03*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: Dying Changes Everything
 
-> "I have been crucified with Christ and I no longer live,
-> but Christ lives in me."
-> — Galatians 2:20
-
----
-
-[Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
+Listen to the song: [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
 **Listen at:** http://go.skylerthomas.com/7U8VKi
 
 ![Scan to listen: Dying Changes Everything](qr-ch04-dying-changes.png)
+
+---
+
+> "I have been crucified with Christ and I no longer live,
+> but Christ lives in me."
+> — Galatians 2:20
 
 ---
 
@@ -198,7 +196,7 @@ This song serves as Movement One's climax because it names the hardest truth: tr
 
 ## Song Lyrics: (Dying Changes Everything)
 
-**Verse 1**
+**[Verse 1]**
 I'm sinking deep, the waters rising
 Lost inside this broken place
 Breathing in the weight of silence
@@ -208,11 +206,11 @@ Shadows closing all around
 But in the stillness I hear whispers
 "Child, you will be found"
 
-**Pre-Chorus**
+**[Pre-Chorus]**
 Tick tock… time fades out
 Love breaks through the doubt
 
-**Chorus**
+**[Chorus]**
 Almost dying changes nothing
 Dying changes everything
 I release the chains I'm clutching
@@ -222,7 +220,7 @@ Breath of heaven fills my lungs
 In surrender I discover
 New life rising with the sun
 
-**Verse 2**
+**[Verse 2]**
 The veil is torn, the light is breaking
 A timeless moment has come
 Flames of mercy burn around me
@@ -232,11 +230,11 @@ Love restores my heart again
 No more running, no more hiding
 I am free, I'm found again
 
-**Pre-Chorus**
+**[Pre-Chorus]**
 Tick tock… time fades out
 Love breaks through the doubt
 
-**Chorus (Big)**
+**[Chorus (Big)]**
 Almost dying changes nothing
 Dying changes everything
 I release the chains I'm clutching
@@ -246,14 +244,14 @@ Breath of heaven fills my lungs
 In surrender I discover
 New life rising with the sun
 
-**Bridge (Build)**
+**[Bridge (Build)]**
 I have crossed from death to life
 You're the fire, You're the light
 Nothing stands but love divine
 Dying changes everything
 *(Repeat as needed, rising each time)*
 
-**Verse 3**
+**[Verse 3]**
 Now I stand, my chains are broken
 Every shadow swept away
 Hope is rising, truth has spoken
@@ -269,7 +267,7 @@ Dying changes everything
 I am living in this presence
 Breathing heaven's holy breath
 
-**Outro (Soft, reflective)**
+**[Outro (Soft, reflective)]**
 Heartbeat slows.
 Tick… tock… time is gone
 Eternal life has just begun

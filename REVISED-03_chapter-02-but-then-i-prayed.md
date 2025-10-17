@@ -1,16 +1,22 @@
 ---
 wp_post_id: 2150
-last_updated: 2025-10-16
-editorial_note: "Revised Chapter 2 - cuts prose redundancy, preserves powerful song"
-version: "Publisher version - Movement 1, Chapter 2 of 3"
+last_updated: 2025-10-17 18:36:02
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 2)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:02*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
+
+Listen to the song: [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
+
+**Listen at:** http://go.skylerthomas.com/swI2s8
+
+![Scan to listen: But Then I Prayed](qr-ch02-but-then-i-prayed.png)
+
+---
 
 > "I cry aloud to the LORD;
 > I lift up my voice to the LORD for mercy."
@@ -113,12 +119,6 @@ This is what prayer in the swamp offers: the chance to be fully known—muck and
 
 ---
 
-[But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
-
-![Scan to listen: But Then I Prayed](qr-ch02-but-then-i-prayed.png)
-
----
-
 ## Song Integration
 
 "But Then I Prayed" captures the turning point: prayer is not religious performance but radical vulnerability before God. The phrase "but then" functions as the hinge between two realities—our powerlessness and God's presence.
@@ -189,50 +189,6 @@ But then I prayed, but then I prayed.
 **[Outro]**
 So I will pray through every fight,
 I'll lift my song in darkest night.
-
----
-
-## The Core Truth
-
-Here's where I need to be straight with you about something from scripture.
-
-There's a letter written two thousand years ago that gets quoted a lot, but usually just one line: "While we were still broken, love died for us."
-
-But here's the full passage:
-
-> "When we were utterly helpless, Christ came at just the right time and died for us sinners... But God showed his great love for us by sending Christ to die for us while we were still sinners."
->
-> — Romans 5:6-8 (NLT)
-
-Four words describe where we were when love came: powerless, lost, broken, opposed.
-
-That's the swamp. No ability to save yourself. No spiritual credentials. Failing morally and spiritually. Actively opposed to truth.
-
-The text doesn't soften it. It names it. And then drops the bomb: WHILE we were still in that state—love came for us.
-
-Not after we cleaned up. Not once we got our act together. Not when we finally mustered enough strength.
-
-**While we were still.**
-
-Swamp-dwellers. Muck-covered. Mid-mess.
-
-C.S. Lewis explains:
-
-> "Fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground floor—that is the only way out of a 'hole.'"
->
-> — C.S. Lewis, *Mere Christianity*
-
-Here is the scandal and the glory: Love comes to you in the muck. Not after you've cleaned yourself up. In the muck. While you're still a rebel. While you're still in the swamp. That's where healing finds you.
-
-There's an ancient song that captures this perfectly:
-
-> "I waited patiently for the LORD to help me, and he turned to me and heard my cry. He lifted me out of the pit of despair, out of the mud and the mire. He set my feet on solid ground and steadied me as I walked along."
->
-> — Psalm 40:1-2 (NLT)
-
-*Out of the slimy pit. Out of the mud and mire.*
-
-That's the swamp. And the promise isn't that you have to climb out yourself. The promise is that God reaches down into the muck and lifts you out.
 
 ---
 
@@ -334,5 +290,7 @@ You're still in the swamp.
 But now you're not alone in it.
 
 And somehow—impossibly—that changes everything.
+
+---
 
 ---

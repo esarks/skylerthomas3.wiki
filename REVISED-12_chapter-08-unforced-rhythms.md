@@ -1,25 +1,16 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-16
-editorial_note: "25% reduction - preserved ALL personal narrative, removed practice section, condensed theological elaborations"
-version: "Publisher version - Movement 3, Chapter 8 (was Ch 9)"
+last_updated: 2025-10-17 18:36:07
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:07*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 8: Unforced Rhythms of Grace
 
-> "Come to me, all you who are weary and burdened,
-> and I will give you rest... Learn from me...
-> and you will find rest for your souls."
-> — Matthew 11:28-29
-
----
-
-[Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
+Listen to the song: [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
 
 **Listen at:** http://go.skylerthomas.com/jYgQNf
 
@@ -27,7 +18,12 @@ version: "Publisher version - Movement 3, Chapter 8 (was Ch 9)"
 
 ---
 
-**An Invitation to Rest**
+> "Come to me, all you who are weary and burdened,
+> and I will give you rest... Learn from me...
+> and you will find rest for your souls."
+> — Matthew 11:28-29
+
+---**An Invitation to Rest**
 
 You've walked through seven chapters now. You've named the swamp, cried out for help, let something die, stepped into living water, found shelter in grace's shadow, received what you don't deserve, and dug deep to let healing reach the wounds.
 

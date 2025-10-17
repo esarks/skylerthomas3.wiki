@@ -1,28 +1,26 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-16
-editorial_note: "10% reduction - lightest edit, preserved all core content"
-version: "Publisher version - Movement 2, Chapter 7 (was Ch 8)"
+last_updated: 2025-10-17 18:36:06
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:06*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
 
-> "They will be like a tree planted by the water
-> that sends out its roots by the stream."
-> — Jeremiah 17:8
-
----
-
-[Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
+Listen to the song: [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
 **Listen at:** http://go.skylerthomas.com/i0kY88
 
 ![Scan to listen: Dig a Little Deeper](qr-ch08-dig-deeper.png)
+
+---
+
+> "They will be like a tree planted by the water
+> that sends out its roots by the stream."
+> — Jeremiah 17:8
 
 ---
 
@@ -396,9 +394,9 @@ The final chorus testifies: "So I dig a little deeper, You meet me in the pain. 
 Since writing this song, excavation has become a rhythm, not a one-time event. But I'm no longer afraid of the digging. The deeper I go, the more grace I find. Time doesn't heal all wounds. But grace—when we're willing to dig deep enough to let it reach us—heals what time cannot.
 
 ---
-## Lyrics: Dig a Little Deeper
+## Song Lyrics: (Dig a Little Deeper)
 
-**Verse 1**
+**[Verse 1]**
 They say that time can heal what's broke,
 But it just whispers empty hope.
 I've waited long, I've played the game,
@@ -409,11 +407,11 @@ But time's been cruel to heart and mind.
 If healing comes with every day,
 Why do I still feel this way?
 
-**Pre-Chorus**
+**[Pre-Chorus]**
 I tried to fake it 'til I made it,
 But I can't outrun what's breaking me.
 
-**Chorus**
+**[Chorus]**
 So I'm gonna dig a little deeper,
 Down where the hurting hides.
 Open the scar so grace can reach,
@@ -425,7 +423,7 @@ I'm gonna dig, dig a little deeper,
 
 ---
 
-**Verse 2**
+**[Verse 2]**
 The night comes calling like before,
 I see those shadows on my door.
 Every memory wakes again,
@@ -436,11 +434,11 @@ And mercy whispers through the sound:
 "You're not alone, I'm still right here,
 Even in your tears."
 
-**Pre-Chorus**
+**[Pre-Chorus]**
 I've tried to numb it, tried to drown it,
 But grace keeps reaching down for me.
 
-**Chorus**
+**[Chorus]**
 So I'm gonna dig a little deeper,
 Down where the hurting hides.
 Open the scar so grace can reach,
@@ -465,7 +463,7 @@ The pain is real — but so are You.
 
 ---
 
-**Bridge**
+**[Bridge]**
 I can't do this on my own,
 But I was never meant to be alone.
 You reach into the mess I've made,
@@ -475,7 +473,7 @@ And for the first time, I believe — I'm alive.
 
 ---
 
-**Final Chorus**
+**[Final Chorus]**
 So I dig a little deeper,
 You meet me in the pain.
 You wash my wounds with holy light,

@@ -1,28 +1,26 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-16
-editorial_note: "30% reduction - focused on Prodigal story, road metaphor, condensed grace explanations"
-version: "Publisher version - Movement 2, Chapter 6 (was Ch 7)"
+last_updated: 2025-10-17 18:36:06
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:06*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: Amazing Grace I Did Receive
 
-> "For it is by grace you have been saved, through faith—
-> and this is not from yourselves, it is the gift of God."
-> — Ephesians 2:8
-
----
-
-[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
+Listen to the song: [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 
 **Listen at:** http://go.skylerthomas.com/UCBWc5
 
 ![Scan to listen: Amazing Grace](qr-ch07-amazing-grace.png)
+
+---
+
+> "For it is by grace you have been saved, through faith—
+> and this is not from yourselves, it is the gift of God."
+> — Ephesians 2:8
 
 ---
 
@@ -299,64 +297,49 @@ Sometimes God lets us exhaust our own options. He lets the path we've chosen rev
 
 ---
 
-## Song Lyrics: Amazing Grace I Did Receive
+## Song Lyrics: (Amazing Grace)
 
 **[Verse 1]**
-I once had gifts from a God who loves,
-I trampled them in the mud;
-I traded it in for my version of freedom,
-Ruling others from my own throne.
-
-Instead of following the Master's plan,
-I wrote one of my own.
-The freedom I was living
-Turned out to make me a slave;
-
-Rather than bringing life to me,
-It buried me in my own grave.
-He led me down a dead end path,
-So He could show me His vision.
-
-It stopped way short of the water of life,
-And I had to make a decision;
-Would I turn around and walk away,
-Fleeing from the water's edge?
-
-Or would I leave my road and run to Him,
-Embracing His freedom pledge?
-I stepped off that dead end road,
-And simply trusted He would save;
-
-With each step I took, I felt His hand,
-Lifting me out of my grave!
+Oh, Your grace, how sweet the sound
+It called me when I was bound
+Your mercy reached into my night
+And led me home into Your light
 
 **[Chorus]**
-Amazing grace, how sweet the sound,
-That saved a wretch like me!
-I once was lost, but now I'm found,
-Was blind, but now I see!
+Your amazing grace has set me free
+It took away the chains on me
+You called my name, I heard Your voice
+Now I'm Yours, my heart rejoice
 
 **[Verse 2]**
-'Twas grace that taught my heart to fear,
-And grace my fears relieved;
-How precious did that grace appear,
-The hour I first believed!
+You bore my shame, You took my sin
+And gave me life, a hope within
+Your love has claimed me as Your own
+I stand redeemed before Your throne
 
 **[Chorus]**
-Amazing grace, how sweet the sound,
-That saved a wretch like me!
-I once was lost, but now I'm found,
-Was blind, but now I see!
+Your amazing grace has set me free
+It took away the chains on me
+You called my name, I heard Your voice
+Now I'm Yours, my heart rejoice
 
-**[Verse 3]**
-'Tis grace hath brought me safe thus far,
-And grace will lead me home!
+**[Bridge]**
+You called me child, You made me whole
+Your love has healed and saved my soul
+Forever I'll sing, forever proclaim
+Your grace, Your mercy, Your holy name
 
-**[Final Chorus]**
-Amazing grace, how sweet the sound,
-That saved a wretch like me!
-I once was lost, but now I'm found,
-Was blind, but now I see!
+**[Outro]**
+Oh, Your grace, how sweet the sound
+Once lost, but now I have been found
+Forever I'll sing, forever proclaim
+Your grace, your mercy, your holy name
+
+**[Refrain]**
+Oh, Your grace, how sweet the sound
+Once lost, but now I have been found
+Forever I'll sing, forever proclaim
+Your grace, your mercy, your holy name
 
 ---
 

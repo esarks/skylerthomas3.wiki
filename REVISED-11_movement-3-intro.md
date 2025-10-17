@@ -1,13 +1,11 @@
 ---
 wp_post_id: 2300
-last_updated: 2025-10-16
-editorial_note: "20% reduction - condensed philosophical sections, kept all chapter overviews"
-version: "Publisher version - Movement 3 Intro"
+last_updated: 2025-10-17 18:36:07
 ---
 
 # Out of the Swamp: How I Found Truth (Movement 3)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:07*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 
@@ -59,23 +57,23 @@ You've left the swamp. You've been washed at the water's edge. Now you're learni
 
 **Chapter 8: Unforced Rhythms of Grace** - The shift from frenzy to rhythm, from performance to presence. What does it mean to work from rest instead of toward it? To build a sustainable spiritual life that doesn't burn out because it was never built on hype in the first place? This is about manna—daily bread, daily grace. About discovering that grace provides the stable foundation beneath life's natural fluctuations.
 
-[Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
+Listen to the song: [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
 
 **Chapter 9: Deep Roots, Strong Growth** - Like a tree planted by streams of water, transformation happens underground before it's visible above the surface. This is the hidden work of spiritual formation—putting to death what doesn't belong (pride, reactivity, isolation, bitterness) and cultivating what does (humility, responsiveness, connection, forgiveness). Deep roots don't guarantee constant productivity, but they do guarantee sustainable fruitfulness over time.
 
-[I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
+Listen to the song: [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
 **Chapter 10: Redemption's Story** - Your story isn't separate from the larger story—it's woven into it. From creation through fall through redemption toward restoration. The pain has purpose. The waiting has meaning. The struggle isn't random. Every chapter of your life, even the broken ones, fits into the narrative of grace.
 
-[Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
+Listen to the song: [Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
 
 **Chapter 11: Nothing is Wasted** - In grace's economy, nothing is wasted. Not "almost nothing." Nothing. Every tear, every failure, every lost year, every broken relationship. This is the scandalous promise that what seems irredeemable can be redeemed. Abraham on Mount Moriah. Joseph from pit to palace. Your timeline viewed through the lens of grace.
 
-[Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
+Listen to the song: [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
 
 **Chapter 12: Living in the Moment** - Most of us live everywhere except the present moment. Replaying yesterday's conversations. Rehearsing tomorrow's scenarios. Carrying the weight of past mistakes and borrowing future worries. This is about learning to be present—to fix your eyes on what's Real instead of on what was or what might be. To trust that this moment, with sufficient grace, is enough.
 
-[This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
+Listen to the song: [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 
 ---
 

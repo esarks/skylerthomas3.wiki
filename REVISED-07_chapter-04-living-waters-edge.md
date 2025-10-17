@@ -1,31 +1,27 @@
 ---
 wp_post_id: 2198
-last_updated: 2025-10-16
-editorial_note: "40% reduction - removed practice section, condensed theology, kept Lake Hefner story"
-version: "Publisher version - Movement 2, Chapter 4 (was Ch 5)"
+last_updated: 2025-10-17 18:36:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 4)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 4: Living Waters Edge
+
+Listen to the song: [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
+
+![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
+
+---
 
 > "Whoever drinks the water I give them will never thirst.
 > Indeed, the water I give them will become in them
 > a spring of water welling up to eternal life."
 > — John 4:14
 
----
-
-[Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
-
-![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
-
----
-
-Have you ever stood at a threshold between your old life and something new? Not knowing if you're ready. Not sure you're worthy. Covered in the evidence of where you've been, wondering if you're clean enough to step forward?
+---Have you ever stood at a threshold between your old life and something new? Not knowing if you're ready. Not sure you're worthy. Covered in the evidence of where you've been, wondering if you're clean enough to step forward?
 
 That's where this chapter lives. At the water's edge.
 
@@ -270,50 +266,43 @@ This song became my declaration that I was wrong about grace. Grace *is* for me.
 
 ## Song Lyrics: (Living Water's Edge)
 
-**(Verse 1)**
-
+**[Verse 1]**
 Have you longed for a miracle, felt unworthy to believe?
 Burdened down by guilt and shame, no hope to be relieved.
 In the darkness, you have wondered, "Can I ever be made whole?"
 Jesus stands with arms wide open, He's the Savior of your soul.
 
-**(Verse 2)**
-
+**[Verse 2]**
 Have you seen a heart surrendered, healed by mercy's gentle hand?
 Felt the joy of restoration, love you cannot understand?
 Bring your pain and all your burdens; leave them at the cross tonight.
 Let His power make you righteous, shining pure in holy light.
 
-**(Chorus)**
-
+**[Chorus]**
 Have you seen a miracle, felt His love that sets you free?
 It's a gift beyond all measure, full of grace and majesty.
 Come and drink the living water, let it wash your fear away.
 Jesus breaks the chains that bind you; He's your miracle today.
 
-**(Verse 3)**
-
+**[Verse 3]**
 Have you felt the weight of sorrow, like a chain you cannot break?
 Every step feels weak and heavy, every move a deep mistake.
 Jesus sees your every struggle, and He whispers, "You are Mine."
 Through His grace, the chains will shatter; you will rise in love divine.
 
-**(Bridge)**
-
+**[Bridge]**
 Lift your hands and call upon Him; He will meet you where you stand.
 Every tear and cry of sorrow, He will hold within His hand.
 Feel the freedom in His presence, leave your past and walk His way.
 Jesus loves you and redeems you; He's your miracle today.
 
-**(Chorus)**
-
+**[Chorus]**
 Have you seen a miracle, felt His love that sets you free?
 It's a gift beyond all measure, full of grace and majesty.
 Come and drink the living water, let it wash your fear away.
 Jesus breaks the chains that bind you; He's your miracle today.
 
-**(Outro)**
-
+**[Outro]**
 He's your miracle today,
 Jesus is your miracle today.
 

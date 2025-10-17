@@ -1,26 +1,16 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-16
-editorial_note: "15% reduction - preserved ALL personal narrative, removed practice section, condensed theological elaborations"
-version: "Publisher version - Movement 3, Chapter 9 (was Ch 10)"
+last_updated: 2025-10-17 18:36:08
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 9)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:08*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 9: Deep Roots, Strong Growth
 
-> "Blessed is the one who trusts in the LORD...
-> They will be like a tree planted by the water...
-> Its leaves are always green; it has no worries...
-> and never fails to bear fruit."
-> — Jeremiah 17:7-8
-
----
-
-[I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
+Listen to the song: [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
 **Listen at:** http://go.skylerthomas.com/DxCmnx
 
@@ -28,7 +18,13 @@ version: "Publisher version - Movement 3, Chapter 9 (was Ch 10)"
 
 ---
 
-**An Invitation to Go Deeper**
+> "Blessed is the one who trusts in the LORD...
+> They will be like a tree planted by the water...
+> Its leaves are always green; it has no worries...
+> and never fails to bear fruit."
+> — Jeremiah 17:7-8
+
+---**An Invitation to Go Deeper**
 
 You've discovered rhythm. You've learned the unforced way of living. You're not in crisis mode anymore.
 

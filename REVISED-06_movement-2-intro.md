@@ -1,13 +1,11 @@
 ---
 wp_post_id: 2193
-last_updated: 2025-10-16
-editorial_note: "32% reduction - condensed opening and entering sections"
-version: "Publisher version - Movement 2 Intro"
+last_updated: 2025-10-17 18:36:03
 ---
 
 # Out of the Swamp: How I Found Truth (Movement 2)
 
-*Last updated: 2025-10-16*
+*Last updated: 2025-10-17 18:36:03*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
@@ -99,19 +97,19 @@ The water's edge is where you stop running from what's Real and start running to
 
 **Chapter 4: Living Waters Edge** - You stand at the edge of the water, filthy from the swamp, convinced you have to clean yourself up before you can approach. But grace invites you to come as you are. The water doesn't recoil—it receives you. This is the scandalous truth: you don't clean yourself up to receive grace. You receive grace to be cleaned.
 
-[Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
+Listen to the song: [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 
 **Chapter 5: In the Shadow of Your Grace** - In the desert of transition, you discover that grace isn't just rescue from the pit—it's shelter in the wilderness. The shadow doesn't remove the sun; it provides covering under it. You learn the difference between hiding FROM truth and hiding IN truth. And you discover that the shadow proves the light is real.
 
-[In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
+Listen to the song: [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 
 **Chapter 6: Amazing Grace I Did Receive** - You stand at the water's edge covered in the consequences of your choices—the shame of trampling on grace, the grave of autonomy, the dead-end road of self-rule. And you hear the whisper: "Amazing grace, that saved a wretch like me." Grace is scandalous precisely because it's for those who don't deserve it. And when you step toward the water, you feel Love's hand lifting you from the grave.
 
-[Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
+Listen to the song: [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
 
 **Chapter 7: Dig a Little Deeper** - The surface mud is washing away, but underneath is scar tissue—layers of protection, coping mechanisms, wounds you've been medicating for years. Real healing requires going deeper. Excavating through performance, shame, wounds, and false beliefs until you hit bedrock truth: You are loved. You are worthy. You are enough. And grace goes all the way down.
 
-[Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
+Listen to the song: [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
 ---
 

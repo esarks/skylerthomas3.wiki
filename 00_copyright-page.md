@@ -5,7 +5,7 @@ Copyright © 2025 by Skyler Thomas
 
 All rights reserved. No part of this book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or by any information storage and retrieval system, without permission in writing from the publisher.
 
-**ISBN:** 979-8-218-83354-1
+**ISBN:** [To be assigned by publisher]
 
 Unless otherwise noted, all Scripture quotations are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission of Zondervan. All rights reserved worldwide.
 
@@ -15,7 +15,7 @@ Scripture quotations marked (The Message) are taken from THE MESSAGE, copyright 
 
 All songs and lyrics copyright © 2025 by Skyler Thomas. All rights reserved.
 
-Cover design by Skyler Thomas Publishing
+Cover design by [Publisher to be determined]
 
 Published in the United States of America
 
@@ -25,4 +25,5 @@ skyler@skylerthomas.com
 
 ---
 
-*First Edition: 20251015b*
+*Publisher Edition: October 2025*
+*12 Chapters, 12 Songs, 3 Movements*
