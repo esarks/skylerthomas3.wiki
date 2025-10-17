@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-17 19:02:15
+last_updated: 2025-10-17 19:08:24
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-17 19:02:15*
+*Last updated: 2025-10-17 19:08:24*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 8: Unforced Rhythms of Grace

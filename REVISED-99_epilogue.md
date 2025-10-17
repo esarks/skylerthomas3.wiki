@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4060
-last_updated: 2025-10-17 19:02:18
+last_updated: 2025-10-17 19:08:26
 ---
 
 # Out of the Swamp: How I found Truth (Epilogue: The Road Ahead)
 
-*Last updated: 2025-10-17 19:02:18*
+*Last updated: 2025-10-17 19:08:26*
 
 You've journeyed from swamp to water's edge to unforced rhythms. You've named your struggle, cried out in prayer, let something die, and discovered that dying to self changes everything.
 

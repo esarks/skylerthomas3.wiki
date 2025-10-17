@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-17 19:02:10
+last_updated: 2025-10-17 19:08:17
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-17 19:02:10*
+*Last updated: 2025-10-17 19:08:17*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
