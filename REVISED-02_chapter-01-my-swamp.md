@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-17 18:36:02
+last_updated: 2025-10-17 18:53:50
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-17 18:36:02*
+*Last updated: 2025-10-17 18:53:50*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -122,15 +122,15 @@ Here's where I need to be straight with you about something from scripture.
 
 There's a letter written two thousand years ago that gets quoted a lot, but usually just one line: "While we were still broken, love died for us."
 
-But here's the full passage:
+But here's the full passage, and it matters:
 
-> "When we were utterly helpless, Christ came at just the right time and died for us sinners... But God showed his great love for us by sending Christ to die for us while we were still sinners."
+> "When we were utterly helpless, Christ came at just the right time and died for us sinners. Now, most people would not be willing to die for an upright person, though someone might perhaps be willing to die for a person who is especially good. But God showed his great love for us by sending Christ to die for us while we were still sinners. And since we have been made right in God's sight by the blood of Christ, he will certainly save us from God's condemnation. For since our friendship with God was restored by the death of his Son while we were still his enemies, we will certainly be saved through the life of his Son."
 >
-> — Romans 5:6-8 (NLT)
+> — Romans 5:6-10 (NLT)
 
 Four words describe where we were when love came: powerless, lost, broken, opposed.
 
-That's the swamp. No ability to save yourself. No spiritual credentials. Failing morally and spiritually. Actively opposed to truth.
+That's the swamp. No ability to save yourself (powerless). No spiritual credentials (lost). Failing morally and spiritually (broken). Actively opposed to truth (enemies).
 
 The text doesn't soften it. It names it. And then drops the bomb: WHILE we were still in that state—love came for us.
 
@@ -140,15 +140,21 @@ Not after we cleaned up. Not once we got our act together. Not when we finally m
 
 Swamp-dwellers. Muck-covered. Mid-mess.
 
-C.S. Lewis explains:
+This is why scripture is different from any other approach. It doesn't start with "get yourself together first." It starts with "you can't, and that's exactly when love shows up."
 
-> "Fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground floor—that is the only way out of a 'hole.'"
+This is the scandal:
+
+> "Now what was the sort of 'hole' man had got himself into? He had tried to set up on his own, to behave as if he belonged to himself. In other words, fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground floor—that is the only way out of a 'hole.'"
 >
 > — C.S. Lewis, *Mere Christianity*
 
-Here is the scandal and the glory: Love comes to you in the muck. Not after you've cleaned yourself up. In the muck. While you're still a rebel. While you're still in the swamp. That's where healing finds you.
+Here is the scandal and the glory: Love comes to you in the muck. Not after you've cleaned yourself up. Not once you've proven yourself worthy. In the muck. While you're still a rebel. While you're still in the swamp. That's where healing finds you.
 
-There's an ancient song that captures this perfectly:
+Here's the swamp's hidden gift: it forces surrender. I'd tried everything else—more discipline, more service, more belief, more performance, even more "morality" (being good). Nothing worked. So I did the only thing left: I laid down my arms.
+
+And here's the glory: that's exactly when healing shows up. Not after you've cleaned yourself up. In the muck. Mid-swamp. While you're still broken and messy and desperate.
+
+There's an ancient song—a testimony from someone who'd been exactly where you are—that captures this perfectly:
 
 > "I waited patiently for the LORD to help me, and he turned to me and heard my cry. He lifted me out of the pit of despair, out of the mud and the mire. He set my feet on solid ground and steadied me as I walked along."
 >
@@ -157,6 +163,12 @@ There's an ancient song that captures this perfectly:
 *Out of the slimy pit. Out of the mud and mire.*
 
 That's the swamp. And the promise isn't that you have to climb out yourself. The promise is that God reaches down into the muck and lifts you out.
+
+Burned out. Swamp-stuck. Performance-exhausted. 
+
+And the promise is this: He hears the cry. He lifts us out. 
+
+And He will give you rest.
 
 ---
 
