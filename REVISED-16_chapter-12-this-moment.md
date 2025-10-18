@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2321
-last_updated: 2025-10-17 19:08:26
+last_updated: 2025-10-17 23:28:47
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 12)
 
-*Last updated: 2025-10-17 19:08:26*
+*Last updated: 2025-10-17 23:28:47*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 12: This Moment is Enough

@@ -1,4 +1,11 @@
+---
+wp_post_id: 4289
+last_updated: 2025-10-17 23:28:48
+---
+
 # Acknowledgments
+
+*Last updated: 2025-10-17 23:28:48*
 
 This book would not exist without the grace of God and the support of countless people who have walked with me through the swamp, the water's edge, and into the unforced rhythms.
 

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4061
-last_updated: 2025-10-17 19:08:13
+last_updated: 2025-10-17 23:28:39
 ---
 
 # Out of the Swamp: How I Found Truth (Introduction)
 
-*Last updated: 2025-10-17 19:08:13*
+*Last updated: 2025-10-17 23:28:39*
 
 ## Introduction
 
@@ -199,37 +199,45 @@ And honesty is where healing begins.
 
 ---
 
-## The Scandal of Love in the Muck
+**A Word About "Scandal"**
 
-Throughout this book, I'll use the word "scandal" often. Here's why:
+When I say love is "scandalous," I mean it operates on principles that violate the economy we know—earning, deserving, performing, paying back. I'm not talking about scandal in the tabloid sense.
 
-A scandal breaks the rules. Violates expectations. Makes people uncomfortable because it doesn't fit the system they've built.
+In every system humans create, love has conditions. But real love says: "I love you covered in swamp mud. I forgive you before you've proven you've changed. I call you 'beloved' when you're still a mess."
 
-**The scandal is this:** In every system humans create, love has conditions. Acceptance has requirements. Forgiveness has limits.
+This is offensive to our sense of fairness. That's the scandal. Love isn't just nice—it's revolutionary.
 
-But love doesn't have to work that way.
+If you could earn it, it wouldn't be free. If you deserved it, it wouldn't be love. If you had to clean up first, it wouldn't be scandalous—it would be sensible.
 
-Love says:
-- "I love you when you're covered in swamp mud."
-- "I forgive you before you've proven you've changed."
-- "I call you 'beloved' when you're still a mess."
-- "I meet you in the muck and call it holy ground."
+But love doesn't do sensible. Love does scandalous. Because if love only came to the deserving, you and I would still be in the swamp.
 
-This offends our sense of fairness. Breaks every rule about how love should work. **That's the scandal.**
+---
 
-If you could earn it, it wouldn't be free—it would be payment.
-If you deserved it, it wouldn't be love—it would be obligation.
-If you had to clean up first, it wouldn't be scandalous—it would be sensible.
-
-But love doesn't do sensible. Love does scandalous.
+Here's the scandalous truth that changes everything:
 
 **Love doesn't wait for you to clean up. It wades into the muck with you.**
 
+And here's the scandal: it calls that muck 'holy ground.' Because anywhere you finally meet your true self IS holy ground—swamp mud and all.
+
+Remember the ancient story of Moses at the burning bush? The voice said, *"Take off your sandals, for the place where you are standing is holy ground."*
+
+Moses was standing in the wilderness. Tending sheep. Running from his past. Not in a temple. Not in a place of worship. In the wilderness.
+
+And the voice said: This is holy ground.
+
+The swamp becomes holy ground when you meet truth there.
+
+Not because the swamp is good. But because honesty enters it. And wherever honesty is becomes sacred.
+
 An ancient truth captures this: *"Love shows itself in this: While we were still broken, restoration came for us."*
 
-While we were still. Not after we cleaned up. Not once we got our act together.
+While we were still.
 
-**While we were still.** In the swamp. In the muck. In the middle of our mess.
+Not after we cleaned up. Not once we got our act together. Not when we finally believed hard enough.
+
+**While we were still.**
+
+In the swamp. In the muck. In the middle of our mess.
 
 ---
 

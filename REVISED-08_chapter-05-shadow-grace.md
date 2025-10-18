@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-17 19:08:22
+last_updated: 2025-10-17 23:28:43
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 5)
 
-*Last updated: 2025-10-17 19:08:22*
+*Last updated: 2025-10-17 23:28:43*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: In the Shadow of Your Grace
@@ -24,7 +24,9 @@ Listen to the song: [In the Shadow of Your Grace](https://www.skylerthomas.com/w
 
 ---
 
-<img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />You've walked through several chapters now. You've named the swamp, cried out for help, let something die, and stepped into living water.
+<img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />
+
+You've walked through several chapters now. You've named the swamp, cried out for help, let something die, and stepped into living water.
 
 But now I need to ask you something important:
 

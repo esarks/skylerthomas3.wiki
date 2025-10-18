@@ -1,3 +1,8 @@
+---
+wp_post_id: 4257
+last_updated: 2025-10-17 23:28:36
+---
+
 **Out of the Swamp: How I Found Truth**
 *A Wayfarer's Journey Through Grace*
 
@@ -25,4 +30,4 @@ skyler@skylerthomas.com
 
 ---
 
-*Publisher Edition: v20251017e*
+*Publisher Edition: v20251017f*
