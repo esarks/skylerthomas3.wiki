@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2319
-last_updated: 2025-10-17 23:28:46
+last_updated: 2025-10-18 09:50:07
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 11)
 
-*Last updated: 2025-10-17 23:28:46*
+*Last updated: 2025-10-18 09:50:07*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 11: Nothing is Wasted
 
-Listen to the song: [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
 
 **Listen at:** http://go.skylerthomas.com/smBjeW
 
@@ -277,7 +276,7 @@ Not "almost nothing." Nothing.
 Every tear. Every failure. Every lost year. God is weaving it into redemption.
 
 ---
-## Song Lyrics: (Nothing is Wasted)
+## Lyrics: Nothing is Wasted
 
 **[Verse 1]**
 You asked me to let go of what I held too tight

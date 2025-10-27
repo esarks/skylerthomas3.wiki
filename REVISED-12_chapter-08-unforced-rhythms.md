@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-17 23:28:45
+last_updated: 2025-10-18 09:50:06
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-17 23:28:45*
+*Last updated: 2025-10-18 09:50:06*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 8: Unforced Rhythms of Grace
 
-Listen to the song: [Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)
 
 **Listen at:** http://go.skylerthomas.com/jYgQNf
 
@@ -380,7 +379,7 @@ The bridge acknowledges reality: "Life feels like ebb and flow, highs and lows t
 When I slip back into frenzy, I sing this. And it brings me back—back to breath, back to rhythm, back to the truth that Jesus' yoke is easy and His burden is light.
 
 ---
-## Lyrics: Mindful Bliss of Grace
+## Lyrics: Unforced Rhythms of Grace
 
 **[Verse 1]**
 Ebb and flow, the waves embrace my feet,

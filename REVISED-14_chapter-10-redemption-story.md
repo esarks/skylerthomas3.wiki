@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2318
-last_updated: 2025-10-17 23:28:46
+last_updated: 2025-10-18 09:50:07
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 10)
 
-*Last updated: 2025-10-17 23:28:46*
+*Last updated: 2025-10-18 09:50:07*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 10: Redemption's Story
 
-Listen to the song: [Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story-Female.mp3)
 
 **Listen at:** http://go.skylerthomas.com/MN36D4
 
@@ -353,12 +352,6 @@ And by grace—scandalous, undeserved, transforming grace—my story is part of 
 ---
 ## Lyrics: Redemption Story
 
-**[Chorus]**
-From the beginning, His love was displayed,
-Through every fall, His promise stayed.
-A Savior's grace, a story divine,
-Redemption secured for hearts like mine.
-
 **[Verse 1]**
 Before the stars adorned the night,
 Before the sun gave earth its light,
@@ -369,12 +362,6 @@ Breathed life into humanity.
 From dust we rose, His Spirit's flame,
 To bear His image, to praise His name.
 
-**[Chorus]**
-From the beginning, His love was displayed,
-Through every fall, His promise stayed.
-A Savior's grace, a story divine,
-Redemption secured for hearts like mine.
-
 **[Verse 2]**
 In Eden's garden, peace was found,
 Until the serpent's lie unbound.
@@ -384,28 +371,6 @@ Yet even then, God's love remained,
 A Savior promised to break the chain.
 From Adam's sin to grace restored,
 A plan of redemption from the Lord.
-
-**[Chorus]**
-From the beginning, His love was displayed,
-Through every fall, His promise stayed.
-A Savior's grace, a story divine,
-Redemption secured for hearts like mine.
-
-**[Verse 3]**
-Through kings and prophets, His voice was heard,
-Declaring His truth, His holy word.
-David, the shepherd, a king would rise,
-Through his line, the Savior arrive.
-Isaiah spoke of a suffering King,
-Who'd bear our sins and salvation bring.
-Elijah's fire, Daniel's stand,
-God's faithfulness across the land.
-
-**[Chorus]**
-From the beginning, His love was displayed,
-Through every fall, His promise stayed.
-A Savior's grace, a story divine,
-Redemption secured for hearts like mine.
 
 **[Bridge]**
 Oh, the cross, where mercy flows,
@@ -427,15 +392,11 @@ The pain, the nails, the world's disgrace?
 Through grief, she trusted, through loss, she prayed,
 Believing in the plan God made.
 
-**[Verse 5]**
-The leaders schemed, their hearts grew cold,
-Blinded by power, they sought control.
-They called Him a blasphemer, sentenced His death,
-Yet love endured with His final breath.
-Betrayed by a kiss for silver's gleam,
-Denied by a friend in a broken dream.
-Yet grace would triumph, death undone,
-Victory through God's risen Son.
+**[Chorus]**
+From the beginning, His love was displayed,
+Through every fall, His promise stayed.
+A Savior's grace, a story divine,
+Redemption secured for hearts like mine.
 
 **[Verse 6]**
 To die with Christ, to rise anew,

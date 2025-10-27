@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-10-17 23:28:44
+last_updated: 2025-10-18 09:50:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-10-17 23:28:44*
+*Last updated: 2025-10-18 09:50:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
 
-Listen to the song: [Dig a Little Deeper](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dig-a-Little-Deeper.mp3)
 
 **Listen at:** http://go.skylerthomas.com/i0kY88
 
@@ -400,7 +399,7 @@ The final chorus testifies: "So I dig a little deeper, You meet me in the pain. 
 Since writing this song, excavation has become a rhythm, not a one-time event. But I'm no longer afraid of the digging. The deeper I go, the more grace I find. Time doesn't heal all wounds. But grace—when we're willing to dig deep enough to let it reach us—heals what time cannot.
 
 ---
-## Song Lyrics: (Dig a Little Deeper)
+## Lyrics: Dig a Little Deeper
 
 **[Verse 1]**
 They say that time can heal what's broke,
@@ -427,8 +426,6 @@ And healing starts when I finally feel.
 I'm gonna dig, dig a little deeper,
 'Til I find my soul.
 
----
-
 **[Verse 2]**
 The night comes calling like before,
 I see those shadows on my door.
@@ -454,9 +451,7 @@ And healing starts when I finally feel.
 I'm gonna dig, dig a little deeper,
 'Til I find my soul.
 
----
-
-**Verse 3 (The Turning Point)**
+**[Verse 3]** (The Turning Point)
 Morning breaks, the light comes in,
 A softer voice beneath my skin.
 The chains I wore begin to slide,
@@ -467,8 +462,6 @@ A quiet peace where fear once slept.
 I'm not the same, I'm waking new,
 The pain is real — but so are You.
 
----
-
 **[Bridge]**
 I can't do this on my own,
 But I was never meant to be alone.
@@ -476,8 +469,6 @@ You reach into the mess I've made,
 And call my broken heart by name.
 You say, "Come and drink from the well that won't run dry."
 And for the first time, I believe — I'm alive.
-
----
 
 **[Final Chorus]**
 So I dig a little deeper,
@@ -488,6 +479,12 @@ It hurts, but I can feel again,
 I can laugh, I can cry again.
 'Cause I dug, I dug a little deeper,
 And I found You there within.
+
+**[Outro]**
+Time can't heal what only Love can mend,
+But Your grace is faithful to the end.
+So I'll dig, dig a little deeper,
+Until I find You there.
 
 ---
 ## Key Takeaways

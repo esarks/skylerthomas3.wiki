@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-17 23:28:43
+last_updated: 2025-10-18 09:50:04
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-10-17 23:28:43*
+*Last updated: 2025-10-18 09:50:04*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: Amazing Grace I Did Receive
 
-Listen to the song: [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/02/Amazing-Grace-Female-Remastered.mp3)
 
 **Listen at:** http://go.skylerthomas.com/UCBWc5
 
@@ -293,7 +292,7 @@ This song is the sound of someone who has been lifted out of the grave by God's 
 
 ---
 
-## Song Lyrics: (Amazing Grace)
+## Lyrics: Amazing Grace I did Receive
 
 **[Verse 1]**
 Oh, Your grace, how sweet the sound

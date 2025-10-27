@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-17 23:28:41
+last_updated: 2025-10-18 09:50:02
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 3)
 
-*Last updated: 2025-10-17 23:28:41*
+*Last updated: 2025-10-18 09:50:02*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: Dying Changes Everything
 
-Listen to the song: [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
 
 **Listen at:** http://go.skylerthomas.com/7U8VKi
 
@@ -194,7 +193,7 @@ The chapter illustrates this through multiple frameworks: the death of the false
 
 This song serves as Movement One's climax because it names the hardest truth: transformation requires death—actual death of who we thought we were, what we thought we needed, how we thought life worked. And on the other side of that death, in the tomb, in the Saturday waiting, resurrection begins.
 
-## Song Lyrics: (Dying Changes Everything)
+## Lyrics: Dying Changes Everything
 
 **[Verse 1]**
 I'm sinking deep, the waters rising
@@ -203,75 +202,75 @@ Breathing in the weight of silence
 Drowning in my own disgrace
 My eyes grow dim, my strength is failing
 Shadows closing all around
-But in the stillness I hear whispers
+But in the stillness I hear You whisper
 "Child, you will be found"
 
 **[Pre-Chorus]**
 Tick tock… time fades out
-Love breaks through the doubt
+Your voice breaks through the doubt
 
 **[Chorus]**
 Almost dying changes nothing
 Dying changes everything
 I release the chains I'm clutching
-Now I rise on healing's wings
+Now I rise on eagle's wings
 Spirit lifts me from the waters
 Breath of heaven fills my lungs
 In surrender I discover
-New life rising with the sun
+New life rising with the Son
 
 **[Verse 2]**
 The veil is torn, the light is breaking
-A timeless moment has come
+Your time has forever come
 Flames of mercy burn around me
-Pulling me toward wholeness' throne
+Pulling me to Kingdom's throne
 Grace like lightning strikes my spirit
 Love restores my heart again
 No more running, no more hiding
-I am free, I'm found again
+I am free in Jesus' name
 
 **[Pre-Chorus]**
 Tick tock… time fades out
-Love breaks through the doubt
+Your voice breaks through the doubt
 
-**[Chorus (Big)]**
+**[Chorus]**
 Almost dying changes nothing
 Dying changes everything
 I release the chains I'm clutching
-Now I rise on healing's wings
+Now I rise on eagle's wings
 Spirit lifts me from the waters
 Breath of heaven fills my lungs
 In surrender I discover
-New life rising with the sun
+New life rising with the Son
 
-**[Bridge (Build)]**
+**[Bridge]**
 I have crossed from death to life
 You're the fire, You're the light
-Nothing stands but love divine
+Nothing stands but Jesus Christ
 Dying changes everything
-*(Repeat as needed, rising each time)*
+(Repeat as needed, rising each time)
 
 **[Verse 3]**
 Now I stand, my chains are broken
 Every shadow swept away
-Hope is rising, truth has spoken
+Hope is rising, faith has spoken
 Night has turned to brighter day
 I will sing of resurrection
-Testify to what love's done
-From the grave into its glory
+Testify to what You've done
+From the grave into Your glory
 All my battles now are won
 
-**Final Chorus / Tag**
+**[Final Chorus / Tag]**
 Almost dying changes nothing
 Dying changes everything
-I am living in this presence
+I am living in Your presence
 Breathing heaven's holy breath
 
-**[Outro (Soft, reflective)]**
-Heartbeat slows.
+**[Outro]**
+THUMP… thump… (heartbeat slows)
 Tick… tock… time is gone
 Eternal life has just begun
-Love, You're my only song
+Jesus, You're my only song
 Dying changed it all
 
 ---

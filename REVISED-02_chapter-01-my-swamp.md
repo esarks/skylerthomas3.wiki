@@ -1,16 +1,16 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-17 23:28:40
+last_updated: 2025-10-18 09:50:01
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-17 23:28:40*
+*Last updated: 2025-10-18 09:50:01*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
 
-Listen to the song: [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
+**Listen at:** http://go.skylerthomas.com/8o4Etw
 
 ![Scan to listen: I Will Rise](qr-ch01-i-will-rise.png)
 
@@ -172,6 +172,22 @@ And He will give you rest.
 
 ---
 
+## The Wayfarer Moment
+
+**You know you're in the swamp when you start defending it.**
+
+I did this for years. Someone would ask if I was okay and I'd have a hundred reasons why my situation was different, more complicated, not what it looked like from the outside.
+
+The swamp doesn't announce itself. It creeps in. And somewhere along the way, you stop trying to get out and start trying to make it work. You get functional in the muck.
+
+But there comes a moment when the defenses fall away and you're left with raw truth: *This place was never meant to sustain life. And I can't keep pretending it does.*
+
+When I finally stopped defending and started admitting—*I'm stuck. I'm drowning. I can't do this anymore*—I discovered that honesty, even desperate honesty, is the language grace understands.
+
+And Love? Love meets you there. In the muck. While you're still covered in it.
+
+---
+
 ## Song Integration
 
 "I Will Rise" emerged from this chapter's core truth: the move from swamp to freedom is not self-rescue, but God-dependent hope. The song expresses the paradox at the center of spiritual transformation—we are utterly powerless to save ourselves, yet called to actively respond to grace.
@@ -184,7 +200,7 @@ The chorus is decision and declaration: *"I won't stay where shadows grow... I'm
 
 ---
 
-## Song Lyrics: (I Will Rise)
+## Lyrics: I Will Rise
 
 **[Verse 1]**
 I built these walls, I learned to fight,
@@ -206,16 +222,18 @@ Leaving the swamp for the morning light.
 Oh, I will rise… I will rise.
 
 **[Verse 2]**
-I told myself I'd find my way,
-But every road looked just the same.
-I tried to be the man I'm not,
-Now I'm breaking, I've lost the plot.
+I made a home in sinking ground,
+Afraid to leave, afraid to drown.
+But chains aren't homes, and wounds don't heal
+When I resist the love you reveal
+The fear, the shame, the weight I've known,
+You call me out, You lead me home.
 
 **[Pre-Chorus]**
-But in the breaking, You are there,
-A God who meets me in despair.
-You reach for me when I can't stand,
-You lift me up with steady hands.
+I hear You calling through the night,
+A voice so strong, yet full of light.
+You pull me close, You draw me higher,
+Out of the swamp, into the fire.
 
 **[Chorus]**
 I won't stay where shadows grow,
@@ -225,24 +243,23 @@ Leaving the swamp for the morning light.
 Oh, I will rise… I will rise.
 
 **[Bridge]**
-You don't ask me to be strong,
-You just ask me to come along.
-You don't demand I have it together,
-You just call me into something better.
+I see the road, I see the dawn,
+And though I shake, I'll carry on.
+No more hiding, no more chains,
+Your grace is stronger than my pain!
 
 **[Final Chorus]**
 I won't stay where shadows grow,
-I'm stepping out, though I don't know
-Exactly how this story ends,
-I'm trusting You to make me whole again.
+Where my heart turns cold, where the dark winds blow,
+I'm stepping out, I'm choosing life,
+Leaving the swamp for the morning light.
 Oh, I will rise… I will rise.
 
 **[Outro]**
-Out of the swamp, into Your grace,
-I lift my eyes, I seek Your face.
-You've called me out, You've called me home,
-I'm stepping forward, no longer alone.
-I will rise… I will rise.
+No turning back, I'm walking free,
+The past is gone, Your love in me.
+The past is gone, Your love in me.
+Oh, I will rise… I will rise.
 
 ---
 

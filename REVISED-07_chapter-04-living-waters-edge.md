@@ -1,16 +1,16 @@
 ---
 wp_post_id: 2198
-last_updated: 2025-10-17 23:28:42
+last_updated: 2025-10-18 09:50:03
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 4)
 
-*Last updated: 2025-10-17 23:28:42*
+*Last updated: 2025-10-18 09:50:03*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 4: Living Waters Edge
 
-Listen to the song: [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
+**Listen at:** http://go.skylerthomas.com/nXiDRV
 
 ![Scan to listen: Living Waters Edge](qr-ch05-living-waters-edge.png)
 
@@ -264,7 +264,7 @@ This song became my declaration that I was wrong about grace. Grace *is* for me.
 
 ---
 
-## Song Lyrics: (Living Water's Edge)
+## Lyrics: Living Waters Edge
 
 **[Verse 1]**
 Have you longed for a miracle, felt unworthy to believe?
@@ -295,6 +295,12 @@ Lift your hands and call upon Him; He will meet you where you stand.
 Every tear and cry of sorrow, He will hold within His hand.
 Feel the freedom in His presence, leave your past and walk His way.
 Jesus loves you and redeems you; He's your miracle today.
+
+**[Verse 4]**
+Have you walked in endless darkness, longing for the morning light?
+Felt the pain of isolation, thinking hope was out of sight?
+Jesus calls you from the shadows; He will lead you by His hand.
+Step into His glorious promise, to the life that He has planned.
 
 **[Chorus]**
 Have you seen a miracle, felt His love that sets you free?

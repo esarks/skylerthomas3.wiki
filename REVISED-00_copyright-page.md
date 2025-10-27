@@ -1,8 +1,7 @@
 ---
 wp_post_id: 4257
-last_updated: 2025-10-17 23:28:36
+last_updated: 2025-10-18 09:49:56
 ---
-
 **Out of the Swamp: How I Found Truth**
 *A Wayfarer's Journey Through Grace*
 
@@ -20,8 +19,6 @@ Scripture quotations marked (The Message) are taken from THE MESSAGE, copyright 
 
 All songs and lyrics copyright © 2025 by Skyler Thomas. All rights reserved.
 
-Cover design by [Publisher to be determined]
-
 Published in the United States of America
 
 **Contact:**
@@ -30,4 +27,4 @@ skyler@skylerthomas.com
 
 ---
 
-*Publisher Edition: v20251017f*
+*Publisher Edition: v20251023a*

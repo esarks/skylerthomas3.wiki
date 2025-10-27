@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2321
-last_updated: 2025-10-17 23:28:47
+last_updated: 2025-10-18 09:50:08
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 12)
 
-*Last updated: 2025-10-17 23:28:47*
+*Last updated: 2025-10-18 09:50:08*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 12: This Moment is Enough
 
-Listen to the song: [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 
 **Listen at:** http://go.skylerthomas.com/jIthAe
 
@@ -327,7 +326,7 @@ The pattern was clear: God's people have always been called to live in the prese
 This isn't resignation. It's liberation. I'm not promised tomorrow. I don't need tomorrow's grace today. I just need this breath, this moment, this sufficient grace right here. When you live from that truth—when you really believe this moment is enough—anxiety loses its grip. You're free to be fully present, fully here, fully alive to the grace that's already present.
 
 ---
-## Song Lyrics: (This Moment is Enough)
+## Lyrics: Living in the Moment
 
 **[Verse 1]**
 In the garden mercy covered the fall,
@@ -363,14 +362,14 @@ The God of creation still makes our lives complete.
 From the garden to the cross, from the grave to today,
 The God who redeemed them is redeeming us the same.
 
-**[Verse 3 – Final Verse]**
-The prophets proclaimed what the Father would do,
-Messiah would come, make all things new.
-From Isaiah's promise to shepherds' surprise,
-The Word became flesh before human eyes.
-Love took on skin in the moment Divine.
+**[Verse 3]**
+Joseph was broken, then lifted again,
+From prison walls to the palace of men.
+What others meant for harm, God turned to grace,
+Forgiveness and mercy took sorrow's place.
+Redemption is here in the moment we're in.
 
-**[Chorus – Final]**
+**[Final Chorus]**
 We're not promised tomorrow, but love is here today.
 The God of all beginnings is guiding every step we take.
 From Genesis to Jesus, His story carries on—

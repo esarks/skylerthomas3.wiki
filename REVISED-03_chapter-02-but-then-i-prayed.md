@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2150
-last_updated: 2025-10-17 23:28:41
+last_updated: 2025-10-18 09:50:02
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 2)
 
-*Last updated: 2025-10-17 23:28:41*
+*Last updated: 2025-10-18 09:50:02*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
 
-Listen to the song: [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
 
 **Listen at:** http://go.skylerthomas.com/swI2s8
 
@@ -119,6 +118,36 @@ This is what prayer in the swamp offers: the chance to be fully known—muck and
 
 ---
 
+## The Wayfarer Moment
+
+**Prayer isn't about having the right words. It's about bringing our real selves—broken, desperate, honest—before whatever we call Real.**
+
+For so long, I thought I had to pray the "right" way. Thought God was listening for spiritual maturity, unwavering faith, positive thinking. So I prayed prayers I thought were acceptable, not prayers that expressed what I actually felt.
+
+Those prayers bounced off the ceiling.
+
+But when I finally stopped performing and started being real—when I prayed the ugly prayers, the doubting prayers, the angry prayers, the desperate prayers—something shifted.
+
+Not because God suddenly started listening. He had been listening all along. But because I finally started being honest.
+
+And honesty is the language of connection.
+
+C.S. Lewis writes:
+
+> "We must lay before Him what is in us, not what ought to be in us."
+>
+> — C.S. Lewis, *Letters to Malcolm: Chiefly on Prayer*
+
+Reality doesn't need our pretense. It already knows the truth. What it wants is for us to know it—and to speak it.
+
+The swamp teaches us to reach out without pretense. To cry out without composing. To pour out our souls without editing.
+
+And when we do, we discover something astonishing: this is the conversation that's been waiting all along.
+
+Not the polished one. The real one.
+
+---
+
 ## Song Integration
 
 "But Then I Prayed" captures the turning point: prayer is not religious performance but radical vulnerability before God. The phrase "but then" functions as the hinge between two realities—our powerlessness and God's presence.
@@ -135,7 +164,7 @@ The repeated refrain "But then I prayed" creates a spiritual practice, training 
 
 ---
 
-## Song Lyrics: But Then I Prayed
+## Lyrics: But Then I Prayed
 
 **[Verse 1]**
 The night was long, the weight was strong,
@@ -179,7 +208,7 @@ Your name alone sustains the saints.
 I called to You, and You replied,
 Your love restored my life inside.
 
-**[Final Chorus]**
+**[Chorus]**
 But then I prayed, and You were near,
 Your voice of love cast out my fear.
 Your mercy came, Your grace remained,
@@ -189,36 +218,10 @@ But then I prayed, but then I prayed.
 **[Outro]**
 So I will pray through every fight,
 I'll lift my song in darkest night.
-
----
-
-## The Wayfarer Moment
-
-**Prayer isn't about having the right words. It's about bringing our real selves—broken, desperate, honest—before whatever we call Real.**
-
-For so long, I thought I had to pray the "right" way. Thought God was listening for spiritual maturity, unwavering faith, positive thinking. So I prayed prayers I thought were acceptable, not prayers that expressed what I actually felt.
-
-Those prayers bounced off the ceiling.
-
-But when I finally stopped performing and started being real—when I prayed the ugly prayers, the doubting prayers, the angry prayers, the desperate prayers—something shifted.
-
-Not because God suddenly started listening. He had been listening all along. But because I finally started being honest.
-
-And honesty is the language of connection.
-
-C.S. Lewis writes:
-
-> "We must lay before Him what is in us, not what ought to be in us."
->
-> — C.S. Lewis, *Letters to Malcolm: Chiefly on Prayer*
-
-Reality doesn't need our pretense. It already knows the truth. What it wants is for us to know it—and to speak it.
-
-The swamp teaches us to reach out without pretense. To cry out without composing. To pour out our souls without editing.
-
-And when we do, we discover something astonishing: this is the conversation that's been waiting all along.
-
-Not the polished one. The real one.
+Your love will hold, Your peace will stay,
+Forevermore, I'll sing and say:
+But then I prayed, and You were near,
+Your light of hope erased my fear.
 
 ---
 

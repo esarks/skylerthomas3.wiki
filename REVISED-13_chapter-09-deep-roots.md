@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-17 23:28:45
+last_updated: 2025-10-18 09:50:06
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 9)
 
-*Last updated: 2025-10-17 23:28:45*
+*Last updated: 2025-10-18 09:50:06*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 9: Deep Roots, Strong Growth
 
-Listen to the song: [I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)
 
 **Listen at:** http://go.skylerthomas.com/DxCmnx
 
@@ -357,7 +356,7 @@ When I sing this now, it reminds me: the work happening underground is just as r
 In season. When roots are ready.
 
 ---
-## Lyrics: I Will Trust You Lord
+## Lyrics: Deep Roots, Strong Growth
 
 **[Verse 1]**
 I will trust You, Lord, my shelter, my song

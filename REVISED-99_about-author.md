@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4288
-last_updated: 2025-10-17 23:28:47
+last_updated: 2025-10-18 09:50:08
 ---
 
 # About the Author
 
-*Last updated: 2025-10-17 23:28:47*
+*Last updated: 2025-10-18 09:50:08*
 
 **Skyler Thomas** is a songwriter, writer, and wayfarer who believes that honest stories and grace-filled truth have the power to change lives.
 

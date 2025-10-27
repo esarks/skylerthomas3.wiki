@@ -1,16 +1,15 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-10-17 23:28:43
+last_updated: 2025-10-18 09:50:04
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 5)
 
-*Last updated: 2025-10-17 23:28:43*
+*Last updated: 2025-10-18 09:50:04*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: In the Shadow of Your Grace
 
-Listen to the song: [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 
 **Listen at:** http://go.skylerthomas.com/wqg9eX
 
@@ -278,61 +277,71 @@ The shadow of grace teaches crucial truths: Proximity matters more than circumst
 
 ---
 
-## Song Lyrics: (In the Shadow of Your Grace)
+## Lyrics: In the Shadow of Your Grace
 
 **[Verse 1]**
-I've been running, I've been hiding,
-Worn out from the fight.
-Tangled up in chains I fastened,
-Lost inside the night.
-
-**[Pre-Chorus]**
-But You call my name, You take the weight,
-You step right into my mistake.
-You tear the veil, You light the way,
-I won't go back, I won't be the same!
+Your grace has lifted me from shame,
+Restoring hope, erasing blame.
+Your mercy shines, my heart is new,
+Forever, Lord, I'll worship you.
 
 **[Chorus]**
-Oh, in the shadow of Your grace,
-Every fear begins to fade.
-Where mercy meets me face to face,
-I am free, I'm not the same!
+Grace, grace, God's grace,
+Lifting the burden, the weight erased.
+Grace, grace, unending grace,
+Love that restores and fills this place.
+Oh, Your grace, grace, God's grace,
+Stronger than sin, forever the same
 
 **[Verse 2]**
-I've been restless, wide-eyed, sleepless,
-Haunted by my past.
-But Your blood is still my ransom,
-And Your love is built to last.
-
-**[Pre-Chorus]**
-You call my name, You take the weight,
-You step right into my mistake.
-You tear the veil, You light the way,
-I won't go back, I won't be the same!
-
-**[Chorus]**
-Oh, in the shadow of Your grace,
-Every fear begins to fade.
-Where mercy meets me face to face,
-I am free, I'm not the same!
+You bore my burden, healed my pain,
+Your sacrifice has broken chains.
+Through every storm, Your love remains,
+I lift my voice in endless praise.
 
 **[Bridge]**
-No more hiding, no more grave,
-Hell is shaking, heaven stays!
-Chains are falling, fear erased,
-I am free in Jesus' name!
+In the shadow of grace, I find my rest,
+Your whisper calms the chaos, the test.
+"Come to Me," You softly say,
+"I'll take your burden; I'll lead the way."
 
-**[Tag]**
-I won't bow down, I won't break,
-Darkness runs when I say His name!
-I won't bow down, I won't break,
-I'm alive in Jesus' name!
+**[Chorus]**
+Grace, grace, God's grace,
+Lifting the burden, the weight erased.
+Grace, grace, unending grace,
+Love that restores and fills this place.
+Oh, Your grace, grace, God's grace,
+Stronger than sin, forever the same
 
-**[Final Chorus]**
-Oh, in the shadow of Your grace,
-Every fear begins to fade.
-Where mercy meets me face to face,
-I am free, I'm not the same!
+**[Verse 3]**
+Your grace, a light that leads my way,
+It fills my soul with joy each day.
+No greater gift could there ever be,
+Than grace that flows eternally.
+
+**[Verse 4]**
+Oh, Lord, You've written my name above,
+Clothed me in mercy, wrapped in love.
+With every breath, my song will rise,
+Your grace, my anthem, never dies.
+
+**[Chorus]**
+Grace, grace, God's grace,
+Lifting the burden, the weight erased.
+Grace, grace, unending grace,
+Love that restores and fills this place.
+Oh, Your grace, grace, God's grace,
+Stronger than sin, forever the same
+
+**[Outro]**
+There's hell on Earth in separation,
+But Heaven comes in Your salvation.
+Grace that pardons, grace that frees,
+Grace that's calling, even me.
+Grace, grace, God's grace,
+Greater than all my sin and disgrace.
+I'm alive in Your name.
+Your grace, my anthem, never dies.
 
 ---
 
