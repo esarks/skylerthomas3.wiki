@@ -311,3 +311,21 @@ And you whisper the only honest prayer left: "Help."
 It's a beginning.
 
 ---
+
+## A Note Before We Continue
+
+Let me be clear about something from the start: this book is about my journey through **THE SWAMP**.
+
+Capital letters. The big one. The decade-long crisis that tried to take me down for good. The moral failure. The community rejection. The soul-exhaustion so deep I thought I'd never find my way out.
+
+That's what you've been reading about and where this book continues.
+
+But I'm also not going to pretend that once you work through this journey, you'll never struggle again. Life will bring other swamps—maybe monthly, weekly, sometimes daily. Moments when you're soul-tired again, when old patterns resurface, when you lose your footing.
+
+But those aren't **THE SWAMP**. Those are the normal challenges of being human and learning to walk with God.  And one thing we are promised, they will come, because... we... are... human.
+
+Truth is, the things I learned about **THE SWAMP** are also just as relevant for our little swamps we face simply because we are human.
+
+So whereever you are in your journey, there are things to be learned about how to handle whatever swamps we may face.
+
+Let's keep walking.
