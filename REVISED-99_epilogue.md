@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4060
-last_updated: 2025-10-18 09:50:09
+last_updated: 2025-10-27 17:22:40
 ---
 
 # Out of the Swamp: How I found Truth (Epilogue: The Road Ahead)
 
-*Last updated: 2025-10-18 09:50:09*
+*Last updated: 2025-10-27 17:22:40*
 
 You've journeyed from swamp to water's edge to unforced rhythms. You've named your struggle, cried out in prayer, let something die, and discovered that dying to self changes everything.
 
@@ -104,4 +104,3 @@ The journey is just beginning.
 
 *"Being confident of this, that he who began a good work in you will carry it on to completion until the day of Christ Jesus."*
 — Philippians 1:6
-

@@ -1,15 +1,14 @@
 ---
 wp_post_id: 2302
-last_updated: 2025-10-18 09:50:06
+last_updated: 2025-10-27 17:22:37
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 8)
 
-*Last updated: 2025-10-18 09:50:06*
+*Last updated: 2025-10-27 17:22:37*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 8: Unforced Rhythms of Grace
-
 
 **Listen at:** http://go.skylerthomas.com/jYgQNf
 

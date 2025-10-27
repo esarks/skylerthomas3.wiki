@@ -1,15 +1,14 @@
 ---
 wp_post_id: 2150
-last_updated: 2025-10-18 09:50:02
+last_updated: 2025-10-27 17:22:33
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 2)
 
-*Last updated: 2025-10-18 09:50:02*
+*Last updated: 2025-10-27 17:22:33*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
-
 
 **Listen at:** http://go.skylerthomas.com/swI2s8
 

@@ -1,15 +1,14 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-10-18 09:50:04
+last_updated: 2025-10-27 17:22:35
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-10-18 09:50:04*
+*Last updated: 2025-10-27 17:22:35*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: Amazing Grace I Did Receive
-
 
 **Listen at:** http://go.skylerthomas.com/UCBWc5
 

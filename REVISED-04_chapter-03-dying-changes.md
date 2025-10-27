@@ -1,15 +1,14 @@
 ---
 wp_post_id: 2190
-last_updated: 2025-10-18 09:50:02
+last_updated: 2025-10-27 17:22:33
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 3)
 
-*Last updated: 2025-10-18 09:50:02*
+*Last updated: 2025-10-27 17:22:33*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: Dying Changes Everything
-
 
 **Listen at:** http://go.skylerthomas.com/7U8VKi
 

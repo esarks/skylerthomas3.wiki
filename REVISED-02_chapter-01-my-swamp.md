@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2148
-last_updated: 2025-10-18 09:50:01
+last_updated: 2025-10-27 17:22:32
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 1)
 
-*Last updated: 2025-10-18 09:50:01*
+*Last updated: 2025-10-27 17:22:32*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -326,6 +326,6 @@ But those aren't **THE SWAMP**. Those are the normal challenges of being human a
 
 Truth is, the things I learned about **THE SWAMP** are also just as relevant for our little swamps we face simply because we are human.
 
-So whereever you are in your journey, there are things to be learned about how to handle whatever swamps we may face.
+Maybe you think this book isn't for you because you're not in **THE SWAMP**.  I think that whereever you are in your journey, there are things to be learned about how to handle whatever swamps we may face, **BIG** or little.
 
 Let's keep walking.
