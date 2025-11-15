@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2281
-last_updated: 2025-11-15 17:10:35
+last_updated: 2025-11-15 17:29:32
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 6)
 
-*Last updated: 2025-11-15 17:10:35*
+*Last updated: 2025-11-15 17:29:32*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: Amazing Grace I Did Receive
@@ -215,39 +215,53 @@ The grace at the water's edge is costly—not in what we pay to receive it, but 
 
 ---
 
-## The Prodigal Son: From the Pigpen to the Father's Embrace
+## The Woman Caught in the Act: Grace When You Deserve Condemnation
 
-Jesus told a story about a younger son who demanded his inheritance early (essentially wishing his father dead), left home, squandered everything, and ended up in a pigpen, so desperate he's eating pig food.
+There's a woman in John 8 who has zero defense. She's been caught in the very act of adultery. Not accused. Not suspected. Caught.
 
-From that pigpen, he makes a decision:
+The religious leaders drag her before Jesus and throw her down in front of the crowd. They're holding stones. The law is clear: adultery is punishable by death.
 
-> "I will go home to my father and say, 'Father, I have sinned against both heaven and you, and I am no longer worthy of being called your son. Please take me on as a hired servant.'"
+She knows what she deserves. There's no excuse. No explanation. No way out.
+
+The leaders aren't really concerned about her. They're using her as bait to trap Jesus. If He says, "Let her go," He's violating the law of Moses. If He says, "Stone her," He's violating His own message of grace.
+
+Jesus doesn't answer immediately. He bends down and writes in the dust. We don't know what He writes. But then He stands and says:
+
+> "All right, but let the one who has never sinned throw the first stone!"
 >
-> — Luke 15:18-19 (NLT)
+> — John 8:7 (NLT)
 
-He's not expecting grace. He's expecting to be a servant at best. He's rehearsing his speech, his offer to earn his way back.
+Then He kneels again and keeps writing.
 
-But watch what happens:
+One by one, the stones drop. The oldest leave first. Then the younger ones. Until it's just Jesus and the woman.
 
-> "So he returned home to his father. And while he was still a long way off, his father saw him coming. Filled with love and compassion, he ran to his son, embraced him, and kissed him."
+> Jesus stood up again and said to the woman, "Where are your accusers? Didn't even one of them condemn you?"
 >
-> — Luke 15:20 (NLT)
-
-The father doesn't wait for the apology. Doesn't wait for the son to grovel. While the son is still far off, the father runs.
-
-When the son tries to give his speech, the father cuts him off. He calls for the best robe, a ring, sandals. He throws a party.
-
-This is scandalous grace. The son deserves nothing. He's squandered everything. He's come home smelling like pigs. But the father doesn't care about what he deserves. The father cares about who he is: his son.
-
-Grace isn't based on worthiness. It's based on relationship.
-
-Henri Nouwen writes:
-
-> "The father's love is unconditional... There are no 'ifs.' The love of the father is given, not as the reward for effort, but as a pure gift. The younger son did not deserve that love... But the father gives it anyway."
+> "No, Lord," she said.
 >
-> — Henri Nouwen, *The Return of the Prodigal Son*
+> And Jesus said, "Neither do I. Go and sin no more."
+>
+> — John 8:10-11 (NLT)
 
-The son comes home to be a servant. The father makes him a son. That's grace.
+**This is amazing grace.**
+
+Not "I'll overlook it this time." Not "You get one more chance." Not "Clean yourself up and then I'll accept you."
+
+Just: "Neither do I condemn you."
+
+She deserved death. She received life. She deserved condemnation. She received freedom. She deserved rejection. She received grace.
+
+This is what grace does. It meets us in our absolute worst moment—when we're guilty, exposed, ashamed, with no defense—and says, "Neither do I condemn you."
+
+Not because we're innocent. We're not. But because grace doesn't operate on the basis of what we deserve. It operates on the basis of who God is.
+
+Philip Yancey writes:
+
+> "Grace means there is nothing we can do to make God love us more... And grace means there is nothing we can do to make God love us less."
+>
+> — Philip Yancey, *What's So Amazing About Grace?*
+
+The woman caught in adultery didn't earn her freedom. She received it. As a gift. From the only One who had the right to condemn her—and chose not to.
 
 ---
 

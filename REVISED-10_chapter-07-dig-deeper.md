@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-11-15 17:10:36
+last_updated: 2025-11-15 17:29:33
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-11-15 17:10:36*
+*Last updated: 2025-11-15 17:29:33*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
@@ -274,49 +274,59 @@ Digging deeper means re-opening the wells. Going back to what was true from the 
 
 And when you do, the water is still there. Still living. Still life-giving.
 
-**The Woman at the Well Going Deeper (John 4)**
+**The Woman Who Had to Dig Deep Within (Mark 5)**
 
-It's noon—the hottest part of the day. No one comes to the well at noon if they can help it. You come in the morning or evening when it's cooler.
+Twelve years. Twelve years of bleeding that never stops.
 
-But this woman comes at noon. Alone. Because she can't face the other women. Can't bear the stares, the whispers, the judgment. Five marriages. Five. And the man she's with now isn't even her husband.
+Twelve years of being ceremonially unclean—unable to touch anyone, unable to worship in the temple, unable to live a normal life.
 
-So she comes when no one else is there.
+Twelve years of doctors who took all her money and made her worse, not better.
 
-Except today, there's a Jewish man sitting by the well. And He speaks to her.
+She's broke. She's desperate. She's isolated. And she's heard that Jesus is passing through town.
 
-The conversation starts surface-level:
+This is her moment. But there's a problem: she's unclean. By law, she shouldn't be in this crowd. If she touches anyone, she defiles them. If she touches Jesus—a rabbi—she could make Him unclean.
 
-Woman: "You're a Jew. I'm a Samaritan. Why are you even talking to me?"
+She has no right to reach out. But she's desperate.
 
-But Jesus goes deeper:
+And desperation forces you to dig deep.
 
-Jesus: "If you knew who was asking, you'd ask me for living water."
+She has to dig past the fear: *What if I'm caught? What if they stone me for defiling the crowd?*
 
-Woman: "You don't have a bucket. Where's this water coming from?"
+She has to dig past the shame: *I'm unclean. I'm untouchable. I don't deserve to be here.*
 
-Still surface. But Jesus goes deeper:
+She has to dig past the doubt: *What if this doesn't work? What if I've spent twelve years hoping and there's no healing for me?*
 
-Jesus: "Everyone who drinks this water will be thirsty again, but whoever drinks the water I give will never thirst."
+But beneath all that fear, beneath all that shame, beneath all that doubt—there's something deeper. A kernel of faith. Small. Fragile. But real.
 
-Woman: "Sir, give me this water!"
+**"If I just touch his clothes, I will be healed."**
 
-Getting closer. But Jesus goes even deeper:
+That's bedrock. That's what she finds when she digs all the way down. Faith. Simple. Desperate. Absolute.
 
-Jesus: "Go call your husband."
+So she pushes through the crowd. Presses in. Reaches out. Her fingers brush the edge of His cloak.
 
-There it is. The question she dreads.
+Immediately, she feels it. The bleeding stops. Twelve years of suffering—gone in an instant.
 
-Woman: "I don't have a husband."
+Jesus stops. "Who touched me?"
 
-Jesus: "You're right. You've had five husbands, and the man you're with now isn't your husband."
+The disciples are confused. "You're in a crowd. Lots of people are touching you."
 
-Now we're at the wound. The shame. The thing she came at noon to avoid facing.
+But Jesus knows. Someone touched Him in faith. And He's not going to let that moment pass without acknowledgment.
 
-And Jesus—He doesn't condemn her. Doesn't lecture her. Doesn't pull back in disgust. He just sees her. Fully. Knows her completely. And still offers her living water.
+Terrified, trembling, the woman falls at His feet and tells Him the whole truth.
 
-From this depth—the place of wound and shame and honesty—she encounters Jesus as the Messiah. And everything changes. She leaves her water jar behind and runs back to town, no longer hiding, and tells everyone: "Come see a man who told me everything I ever did!"
+> "Daughter, your faith has healed you. Go in peace and be freed from your suffering."
+>
+> — Mark 5:34
 
-That's what happens when we let truth go deep. Transformation flows from depth, not surface.
+**This is what happens when you dig deep.**
+
+She could have stayed on the surface—stayed home, stayed safe, stayed isolated. But she dug deeper. Past the fear. Past the shame. Past the doubt. All the way down to faith.
+
+And when she acted on what she found in the depths, everything changed.
+
+Digging deep isn't passive. It's not just introspection or self-awareness. It's excavating all the way down to bedrock truth and then acting on it—even when it's risky, even when it's terrifying, even when you have no guarantee it will work.
+
+That's the work of going deeper. And it's the only way to breakthrough.
 
 ---
 ## The Core Scripture Truth

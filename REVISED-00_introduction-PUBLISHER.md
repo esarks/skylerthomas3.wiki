@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4061
-last_updated: 2025-11-15 17:10:30
+last_updated: 2025-11-15 17:29:27
 ---
 
 # Out of the Swamp: How I Found Truth (Introduction)
 
-*Last updated: 2025-11-15 17:10:30*
+*Last updated: 2025-11-15 17:29:27*
 
 ## Introduction
 

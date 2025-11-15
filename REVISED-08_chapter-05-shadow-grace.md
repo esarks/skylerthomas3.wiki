@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2279
-last_updated: 2025-11-15 17:10:35
+last_updated: 2025-11-15 17:29:32
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 5)
 
-*Last updated: 2025-11-15 17:10:35*
+*Last updated: 2025-11-15 17:29:32*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: In the Shadow of Your Grace
