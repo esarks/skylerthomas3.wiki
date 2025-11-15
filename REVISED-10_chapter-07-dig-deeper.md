@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-11-15 15:35:39
+last_updated: 2025-11-15 17:10:36
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-11-15 15:35:39*
+*Last updated: 2025-11-15 17:10:36*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
@@ -16,9 +16,9 @@ last_updated: 2025-11-15 15:35:39
 
 ---
 
-> "They will be like a tree planted by the water
-> that sends out its roots by the stream."
-> — Jeremiah 17:8
+> "Blows and wounds scrub away evil,
+> and beatings purge the inmost being."
+> — Proverbs 20:30
 
 ---
 
