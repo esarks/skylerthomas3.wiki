@@ -27,4 +27,4 @@ skyler@skylerthomas.com
 
 ---
 
-*Publisher Edition: v20251029a*
+*Publisher Edition: v20251115a*

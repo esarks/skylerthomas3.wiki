@@ -1,11 +1,11 @@
 ---
 wp_post_id: 4061
-last_updated: 2025-10-29 01:36:24
+last_updated: 2025-11-15 05:06:12
 ---
 
 # Out of the Swamp: How I Found Truth (Introduction)
 
-*Last updated: 2025-10-29 01:36:24*
+*Last updated: 2025-11-15 05:06:12*
 
 ## Introduction
 
@@ -73,7 +73,7 @@ That restlessness? That's not a flaw. That's your soul telling you there's somet
 
 You know that moment when you can't keep pretending anymore?
 
-For me, it came in eight words: *"I can't do this anymore."*
+For me, it came in five words: *"I can't do this anymore."*
 
 Then my world crumbled.
 

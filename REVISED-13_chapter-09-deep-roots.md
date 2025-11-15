@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2317
-last_updated: 2025-10-29 01:36:31
+last_updated: 2025-11-15 05:06:20
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 9)
 
-*Last updated: 2025-10-29 01:36:31*
+*Last updated: 2025-11-15 05:06:20*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 ### Chapter 9: Deep Roots, Strong Growth
