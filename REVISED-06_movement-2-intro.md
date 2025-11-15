@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2193
-last_updated: 2025-11-15 17:56:18
+last_updated: 2025-11-15 17:59:05
 ---
 
 # Out of the Swamp: How I Found Truth (Movement 2)
 
-*Last updated: 2025-11-15 17:56:18*
+*Last updated: 2025-11-15 17:59:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 

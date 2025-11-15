@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-11-15 17:56:20
+last_updated: 2025-11-15 17:59:08
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-11-15 17:56:20*
+*Last updated: 2025-11-15 17:59:08*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
@@ -529,60 +529,22 @@ These aren't questions to answer quickly. They're invitations to dig.
 ---
 ## Closing Image
 
-You're clean now. Truly, completely clean. The water washed away every trace of the swamp, and you're grateful—so deeply grateful—for that grace.
+You're clean now. Standing in the light, looking down at yourself, and you're grateful. So deeply grateful.
 
-You look down at yourself and see what grace has done. The mud is gone. You're cleansed. Made new.
+The swamp mud is gone. Washed away. You're clean.
 
-And you're thankful.
+But as you stand there, you notice something. Places that feel... numb. Like old wounds that healed on the surface but never got treated underneath. Scar tissue where you should feel—joy, sorrow, love—but don't.
 
-But as you stand there, clean and whole in one sense, you become aware of something else. Something deeper. Something beneath the surface.
+You're clean. But you're not yet whole.
 
-You feel it first as numbness. Places where you know you should feel something—joy, sorrow, anger, compassion—but you don't. There's just... nothing. Like nerve endings that stopped working long ago.
+And you realize: the grace that cleansed you is the same grace that will heal you. But this healing requires going deeper. Past the surface. Into the buried places you've been protecting for years.
 
-Then you realize: being spiritually clean doesn't automatically mean you're emotionally whole.
+You're ready now. Clean enough. Safe enough. Loved enough.
 
-The water cleansed you from sin. That work is done. Finished. Complete.
+The shovel is in your hand. The ground beneath your feet is solid.
 
-But there's another kind of healing you need. Not cleansing from guilt—that's accomplished. But healing from wounds. Deep wounds. The kind that happened long ago and never got treated properly.
+And you begin to dig.
 
-Places where you were hurt, betrayed, abandoned, abused. Places where you learned to survive by shutting down. By numbing out. By building scar tissue so thick you can't feel anything anymore.
-
-Being clean is glorious. But wholeness requires something more.
-
-It requires digging deeper.
-
-You have to excavate through the layers of scar tissue. Uncover the wounds you've been protecting for years. Let light and air reach the places that have been buried in darkness.
-
-This isn't about getting clean—you're already clean. This is about getting whole. About removing the barriers that keep you from feeling all the emotions God designed you to feel.
-
-Because God didn't cleanse you just so you could live a numb, half-alive existence. He cleansed you so you could feel—deeply, fully, truly.
-
-Joy without reservation. Sorrow without shame. Anger without guilt. Compassion without burnout. Love without fear.
-
-But to feel those things, you have to dig. You have to go back to the wounded places and do the hard work of uncovering what you've spent years burying.
-
-You have to let yourself feel the pain you've been avoiding. Name the trauma you've been minimizing. Acknowledge the damage you've been denying.
-
-Not because you're not clean. You are.
-
-But because scar tissue—even on clean skin—can keep you from feeling what you were meant to feel.
-
-So you dig. Carefully. Patiently. With the help of the One who knows every wound, every scar, every place you've learned to go numb.
-
-And as you dig, something surprising happens: the deeper you go, the more you feel. Not just pain—though yes, there's pain. But also relief. Release. The slow, steady return of sensation to places that have been numb for years.
-
-You're learning that wholeness isn't the same as cleanliness. Wholeness is what happens when you're clean enough to do the deeper work. Free enough to face the wounds. Safe enough to feel again.
-
-You're clean. You're grateful. And now—now you're digging deeper.
-
-Because the goal isn't just to be clean. It's to be whole. Fully alive. Able to feel every emotion God designed you to feel.
-
-And that kind of wholeness? It requires going deep.
-
-Great is His faithfulness. New every morning. Deep enough to reach the deepest wound. Patient enough to walk with you through every layer. Gentle enough to heal what's been broken for so long.
-
-You're not done digging. There's always more to uncover. Always deeper to go.
-
-But you're not afraid anymore. Because you know now: you're clean enough to do this work. And the One who cleansed you will be with you as you dig.
+Great is His faithfulness. New every morning. Deep enough to reach the deepest wound.
 
 ---
