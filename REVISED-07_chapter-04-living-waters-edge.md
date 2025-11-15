@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2198
-last_updated: 2025-11-15 17:59:06
+last_updated: 2025-11-15 18:07:03
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 4)
 
-*Last updated: 2025-11-15 17:59:06*
+*Last updated: 2025-11-15 18:07:03*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 4: Living Waters Edge

@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-11-15 17:59:08
+last_updated: 2025-11-15 18:07:05
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-11-15 17:59:08*
+*Last updated: 2025-11-15 18:07:05*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
@@ -529,21 +529,25 @@ These aren't questions to answer quickly. They're invitations to dig.
 ---
 ## Closing Image
 
-You're clean now. Standing in the light, looking down at yourself, and you're grateful. So deeply grateful.
+When the water washed away the swamp mud, you stood there clean. Grateful. Made new.
 
-The swamp mud is gone. Washed away. You're clean.
+But then you noticed something. Places that felt... numb. Old wounds that had healed over on the surface but never got treated underneath. Scar tissue where you should have felt joy, sorrow, love—but didn't.
 
-But as you stand there, you notice something. Places that feel... numb. Like old wounds that healed on the surface but never got treated underneath. Scar tissue where you should feel—joy, sorrow, love—but don't.
+You were clean. But you weren't yet whole.
 
-You're clean. But you're not yet whole.
+And you realized something crucial: you couldn't selectively numb. You couldn't keep the pain buried and expect to feel the joy. If you numbed the bad, you numbed the good too.
 
-And you realize: the grace that cleansed you is the same grace that will heal you. But this healing requires going deeper. Past the surface. Into the buried places you've been protecting for years.
+So you took the shovel. You did the hard work of digging deeper.
 
-You're ready now. Clean enough. Safe enough. Loved enough.
+Layer by layer, you excavated through the scar tissue. You uncovered the wounds you'd been protecting for years. The betrayals. The abandonments. The places where you learned to shut down just to survive.
 
-The shovel is in your hand. The ground beneath your feet is solid.
+And as you dug—carefully, honestly, with trembling hands—you let God's grace reach those deep places. Not just surface cleaning. Deep healing. Down to bedrock.
 
-And you begin to dig.
+It hurt. Yes. But as the light reached wounds that had festered in darkness, something else happened too: you began to feel again.
+
+Not just pain. Everything. The full range of what it means to be human. To be whole.
+
+You're standing on bedrock now. The ground beneath your feet is solid. The wounds are open to the light. And God's grace—faithful, patient, deep enough to reach the deepest place—is doing its healing work.
 
 Great is His faithfulness. New every morning. Deep enough to reach the deepest wound.
 

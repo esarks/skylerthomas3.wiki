@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2300
-last_updated: 2025-11-15 17:59:08
+last_updated: 2025-11-15 18:07:05
 ---
 
 # Out of the Swamp: How I Found Truth (Movement 3)
 
-*Last updated: 2025-11-15 17:59:08*
+*Last updated: 2025-11-15 18:07:05*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS OF LIFE (The Transformation)
 
