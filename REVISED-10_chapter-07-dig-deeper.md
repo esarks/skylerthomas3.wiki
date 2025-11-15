@@ -1,11 +1,11 @@
 ---
 wp_post_id: 2296
-last_updated: 2025-11-15 17:29:33
+last_updated: 2025-11-15 17:56:20
 ---
 
 # Out of the Swamp: How I Found Truth (Chapter 7)
 
-*Last updated: 2025-11-15 17:29:33*
+*Last updated: 2025-11-15 17:56:20*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Dig a Little Deeper
@@ -529,36 +529,60 @@ These aren't questions to answer quickly. They're invitations to dig.
 ---
 ## Closing Image
 
-You're in the water now, and it's deeper than before. Not ankle-deep anymore. Waist-deep. The current is stronger here, pulling at you, but also holding you.
+You're clean now. Truly, completely clean. The water washed away every trace of the swamp, and you're grateful—so deeply grateful—for that grace.
 
-And you're doing something you've never done before: you're digging. Not on dry land where you can control the excavation. In the water. Letting the current carry away what you unearth.
+You look down at yourself and see what grace has done. The mud is gone. You're cleansed. Made new.
 
-You dig through performance—the mask you've worn for so long it feels like your face. You lift it off and hand it to the current. It floats away downstream.
+And you're thankful.
 
-You dig through shame—the voice that's been screaming "you're not enough" for years. You name it as a lie, and the water washes it away.
+But as you stand there, clean and whole in one sense, you become aware of something else. Something deeper. Something beneath the surface.
 
-You dig through the wounds—the places where you were hurt, betrayed, abandoned. You open them to the light and air, and you feel the sting. But you also feel the water, clean and living, flowing into the wound. Washing out the infection. Beginning to heal what's been festering in the dark.
+You feel it first as numbness. Places where you know you should feel something—joy, sorrow, anger, compassion—but you don't. There's just... nothing. Like nerve endings that stopped working long ago.
 
-You dig through the false beliefs—"I'm broken beyond repair," "I'm too much," "I'm not enough"—and as each one surfaces, you hold it up to the light. And in the light, you see it for what it is: a lie. Not bedrock. Not truth. Just debris.
+Then you realize: being spiritually clean doesn't automatically mean you're emotionally whole.
 
-And finally—finally—you hit bedrock.
+The water cleansed you from sin. That work is done. Finished. Complete.
 
-Solid. Unshakeable. True.
+But there's another kind of healing you need. Not cleansing from guilt—that's accomplished. But healing from wounds. Deep wounds. The kind that happened long ago and never got treated properly.
 
-*Take a breath.*
+Places where you were hurt, betrayed, abandoned, abused. Places where you learned to survive by shutting down. By numbing out. By building scar tissue so thick you can't feel anything anymore.
 
-You are loved. You are worthy. You are enough. You are beloved. Not because of what you do. Because of who you are. Who you've always been, underneath.
+Being clean is glorious. But wholeness requires something more.
 
-The water is deeper here. But you're not drowning. You're standing. On bedrock. And the current that once felt threatening now feels like an embrace.
+It requires digging deeper.
 
-You've dug a little deeper. And what you found—what was there all along—is grace. Deep, abiding, bedrock grace.
+You have to excavate through the layers of scar tissue. Uncover the wounds you've been protecting for years. Let light and air reach the places that have been buried in darkness.
 
-Great is His faithfulness. New every morning. Deep enough to reach the deepest wound. Strong enough to carry you through the healing.
+This isn't about getting clean—you're already clean. This is about getting whole. About removing the barriers that keep you from feeling all the emotions God designed you to feel.
+
+Because God didn't cleanse you just so you could live a numb, half-alive existence. He cleansed you so you could feel—deeply, fully, truly.
+
+Joy without reservation. Sorrow without shame. Anger without guilt. Compassion without burnout. Love without fear.
+
+But to feel those things, you have to dig. You have to go back to the wounded places and do the hard work of uncovering what you've spent years burying.
+
+You have to let yourself feel the pain you've been avoiding. Name the trauma you've been minimizing. Acknowledge the damage you've been denying.
+
+Not because you're not clean. You are.
+
+But because scar tissue—even on clean skin—can keep you from feeling what you were meant to feel.
+
+So you dig. Carefully. Patiently. With the help of the One who knows every wound, every scar, every place you've learned to go numb.
+
+And as you dig, something surprising happens: the deeper you go, the more you feel. Not just pain—though yes, there's pain. But also relief. Release. The slow, steady return of sensation to places that have been numb for years.
+
+You're learning that wholeness isn't the same as cleanliness. Wholeness is what happens when you're clean enough to do the deeper work. Free enough to face the wounds. Safe enough to feel again.
+
+You're clean. You're grateful. And now—now you're digging deeper.
+
+Because the goal isn't just to be clean. It's to be whole. Fully alive. Able to feel every emotion God designed you to feel.
+
+And that kind of wholeness? It requires going deep.
+
+Great is His faithfulness. New every morning. Deep enough to reach the deepest wound. Patient enough to walk with you through every layer. Gentle enough to heal what's been broken for so long.
 
 You're not done digging. There's always more to uncover. Always deeper to go.
 
-But you're not afraid anymore. Because you know now: the deeper you dig, the more grace you find.
-
-And grace, you're discovering, has no bottom.
+But you're not afraid anymore. Because you know now: you're clean enough to do this work. And the One who cleansed you will be with you as you dig.
 
 ---
